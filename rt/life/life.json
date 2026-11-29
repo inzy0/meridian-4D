@@ -1,0 +1,602 @@
+{
+ "checked": "2026-11-29",
+ "levels": [
+  {
+   "key": "molecule",
+   "label": "Molecules",
+   "icon": "⚛️",
+   "define": {
+    "quote": "Any large molecule is referred to as macromolecule (macro- = “large”), and the organic compounds in this section all fit this description.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 80",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "needs": {
+    "quote": "1.4 Requirements for Human Life Humans cannot survive for more than a few minutes without oxygen, for more than several days without water, and for more than several weeks without carbohydrates, lipids, proteins, vitamins, and minerals.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 51",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "source": {
+    "quote": "It is convenient to consider the structures of the body in terms of fundamental levels of organization that increase in complexity: subatomic particles, atoms, molecules, organelles, cells, tissues, organs, organ systems, organisms and biosphere (Figure 1.3).",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 25",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "key": "organelle",
+   "label": "Organelles",
+   "icon": "🫧",
+   "define": {
+    "quote": "It is convenient to consider the structures of the body in terms of fundamental levels of organization that increase in complexity: subatomic particles, atoms, molecules, organelles, cells, tissues, organs, organ systems, organisms and biosphere (Figure 1.3).",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 25",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "needs": {
+    "quote": "A human cell typically consists of flexible membranes that enclose cytoplasm, a water-based cellular fluid together with a variety of tiny functioning units called organelles.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 27",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "source": {
+    "quote": "A human cell typically consists of flexible membranes that enclose cytoplasm, a water-based cellular fluid together with a variety of tiny functioning units called organelles.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 27",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "key": "cell",
+   "label": "Cells",
+   "icon": "🔬",
+   "define": {
+    "quote": "A cell is the smallest independently functioning unit of a living organism.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 26",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "needs": {
+    "quote": "Nutrients A nutrient is a substance in foods and beverages that is essential to human survival.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 33",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "source": {
+    "quote": "They also focus particularly on how the body’s regions, important chemicals, and cells maintain homeostasis.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 17",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "key": "tissue",
+   "label": "Tissues",
+   "icon": "🧫",
+   "define": {
+    "quote": "A tissue is a group of many similar cells (though sometimes composed of a few related types) that work together to perform a specific function.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 27",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "needs": {
+    "quote": "FIGURE 1.1 Blood Pressure A proficiency in anatomy and physiology is fundamental to any career in the health professions.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 23",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "source": {
+    "quote": "The Four Types of Tissues Epithelial tissue, also referred to as epithelium, refers to the sheets of cells that cover exterior surfaces of the body, line internal cavities and passageways, and form certain glands.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 146",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "key": "organ",
+   "label": "Organs",
+   "icon": "🫀",
+   "define": {
+    "quote": "An organ is an anatomically distinct structure of the body composed of two or more tissue types.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 27",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "needs": {
+    "quote": "This very cold temperature helps the heart muscle to tolerate its lack of blood supply during the surgery.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 34",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "source": {
+    "quote": "Microscopic anatomy includes cytology, the study of cells and histology, the study of tissues.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 24",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "key": "system",
+   "label": "Organ systems",
+   "icon": "🫁",
+   "define": {
+    "quote": "An organ system is a group of organs that work together to perform major functions or meet physiological needs of the body.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 27",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "needs": {
+    "quote": "They also focus particularly on how the body’s regions, important chemicals, and cells maintain homeostasis.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 17",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "source": {
+    "quote": "It is convenient to consider the structures of the body in terms of fundamental levels of organization that increase in complexity: subatomic particles, atoms, molecules, organelles, cells, tissues, organs, organ systems, organisms and biosphere (Figure 1.3).",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 25",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "key": "organism",
+   "label": "Organism",
+   "icon": "🧍",
+   "define": {
+    "quote": "The organism level is the highest level of organization.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 29",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "needs": {
+    "quote": "This book covers eleven distinct organ systems in the human body (Figure 1.4 and Figure 1.5).",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 27",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "source": {
+    "quote": "Everyday Connections tie anatomical and physiological concepts to emerging issues and discuss these in terms of everyday life.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 19",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  }
+ ],
+ "embryo": [
+  {
+   "when": "Day 0",
+   "title": "Fertilisation",
+   "theme": "single cell",
+   "quote": {
+    "quote": "Fertilization is a complex multi-step process that is complete in 24 hours.",
+    "src": "Embryology, Fertilization",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "when": "Week 1",
+   "title": "Cleavage & blastocyst",
+   "theme": "cleavage",
+   "quote": {
+    "quote": "Important events that occur during the first week of human embryonic development include gamete approximation, contact and fusion of gametes, fertilization, mitotic cleavage of the blastomere, morula formation, blastocyst formation, and implantation of the blastocyst.",
+    "src": "Embryology, Week 1",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "when": "Week 1",
+   "title": "Implantation begins",
+   "theme": "blastocyst",
+   "quote": {
+    "quote": "Important events that occur during the first week of human embryonic development include gamete approximation, contact and fusion of gametes, fertilization, mitotic cleavage of the blastomere, morula formation, blastocyst formation, and implantation of the blastocyst.",
+    "src": "Embryology, Week 1",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "when": "Week 2",
+   "title": "Bilaminar disc",
+   "theme": "two layers",
+   "quote": {
+    "quote": "Bilaminar Disc Formation Similar to the outer trophoblast layer, the inner cell mass also differentiates to generate a bilaminar disc composed of the hypoblast and epiblast.",
+    "src": "Embryology, Week 2-3",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "when": "Week 3",
+   "title": "Gastrulation (three germ layers)",
+   "theme": "ectoderm mesoderm endoderm",
+   "quote": {
+    "quote": "Gastrulation is a complex process involving the embryo reorganizing itself to generate the three embryonic germ layers, endoderm, mesoderm, and ectoderm.",
+    "src": "Embryology, Week 2-3",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "when": "Week 3",
+   "title": "Neurulation",
+   "theme": "ectoderm",
+   "quote": {
+    "quote": "Cells situated ventrally in each somite de-epithelise to form sclerotome, which migrates around the notochord and neural tube to differentiate into the bones of the axial skeleton. Similarly, the myotome also de-epithelializes to form skeletal muscle, with the remaining dermatome forming the dermis of the skin.",
+    "src": "Embryology, Week 2-3",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "when": "Weeks 3-8",
+   "title": "Organogenesis (organs form)",
+   "theme": "organs form",
+   "quote": {
+    "quote": "The transformation of a single cell into a complex multicellular organism is an intricate, fascinating process, entailing a series of rapid cell divisions and differentiation.",
+    "src": "Embryology, Week 2-3",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  }
+ ],
+ "germ": [
+  {
+   "layer": "Ectoderm",
+   "quote": {
+    "quote": "Gastrulation is a complex process involving the embryo reorganizing itself to generate the three embryonic germ layers, endoderm, mesoderm, and ectoderm.",
+    "src": "Embryology, Week 2-3",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "layer": "Mesoderm",
+   "quote": {
+    "quote": "The epiblast will later differentiate into embryonic germ layers, the amniotic membrane and extraembryonic mesoderm.",
+    "src": "Embryology, Week 2-3",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "layer": "Endoderm",
+   "quote": {
+    "quote": "The hypoblast spreads along the cytotrophoblast lining the blastocoel to form an extraembryonic coelom, the yolk sac, enclosed by a layer of extraembryonic endodermal cells known as Heuser’s membrane.",
+    "src": "Embryology, Week 2-3",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  }
+ ],
+ "dna": [
+  {
+   "class": "DNA → RNA → protein",
+   "icon": "🧬",
+   "quote": {
+    "quote": "In fact, chemicals called nucleotide bases are the foundation of the genetic code with the instructions on how to build and maintain the human body from conception through old age.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 57",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "class": "Proteins",
+   "icon": "🧵",
+   "quote": {
+    "quote": "Messenger RNA (mRNA) is created during protein synthesis to carry the genetic instructions from the DNA to the cell’s protein manufacturing plants in the cytoplasm, the ribosomes.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 91",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "class": "Carbohydrates",
+   "icon": "🍞",
+   "quote": {
+    "quote": "The energy-yielding nutrients are primarily carbohydrates and lipids, while proteins mainly supply the amino acids that are the building blocks of the body itself.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 33",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "class": "Lipids (fats)",
+   "icon": "🧈",
+   "quote": {
+    "quote": "The energy-yielding nutrients are primarily carbohydrates and lipids, while proteins mainly supply the amino acids that are the building blocks of the body itself.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 33",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "class": "Nucleic acids",
+   "icon": "🔗",
+   "quote": {
+    "quote": "A nucleotide is one of a class of organic compounds composed of three subunits: • one or more phosphate groups • a pentose sugar: either deoxyribose or ribose • a nitrogen-containing base: adenine, cytosine, guanine, thymine, or uracil Nucleotides can be assembled into nucleic acids (DNA or RNA) or the energy compound adenosine triphosphate.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 90",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "class": "Blood cells (hematopoiesis)",
+   "icon": "🩸",
+   "quote": {
+    "quote": "Understanding embryonic hematopoiesis provides critical insight into the origins of congenital anemias and hematologic disorders.",
+    "src": "Embryology, Hematopoiesis",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  }
+ ],
+ "tree": [
+  {
+   "id": "zygote",
+   "parent": null,
+   "name": "zygote",
+   "cl": "CL:0010017",
+   "kind": "totipotent",
+   "quote": {
+    "quote": "Sperm from a male meets an ovum from a female to form a zygote; this is the point at which pregnancy begins and marks the start of a 280-day journey for the female.",
+    "src": "Embryology, Fertilization",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "icm",
+   "parent": "zygote",
+   "name": "inner cell mass cell",
+   "cl": "CL:2000020",
+   "kind": "pluripotent",
+   "quote": {
+    "quote": "The group of cells present in the center of the morula will eventually give rise to the inner cell mass and the embryo proper. The cells at the periphery, the outer cell mass cells, are critical in the cavitation of the morula that occurs as it transitions into a blastocyst.",
+    "src": "Embryology, Week 1",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "ecto",
+   "parent": "icm",
+   "name": "ectodermal cell",
+   "cl": "CL:0000221",
+   "kind": "germ layer",
+   "quote": {
+    "quote": "Gastrulation is a complex process involving the embryo reorganizing itself to generate the three embryonic germ layers, endoderm, mesoderm, and ectoderm.",
+    "src": "Embryology, Week 2-3",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "meso",
+   "parent": "icm",
+   "name": "mesodermal cell",
+   "cl": "CL:0000222",
+   "kind": "germ layer",
+   "quote": {
+    "quote": "The epiblast will later differentiate into embryonic germ layers, the amniotic membrane and extraembryonic mesoderm.",
+    "src": "Embryology, Week 2-3",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "endo",
+   "parent": "icm",
+   "name": "endodermal cell",
+   "cl": "CL:0000223",
+   "kind": "germ layer",
+   "quote": {
+    "quote": "The hypoblast spreads along the cytotrophoblast lining the blastocoel to form an extraembryonic coelom, the yolk sac, enclosed by a layer of extraembryonic endodermal cells known as Heuser’s membrane.",
+    "src": "Embryology, Week 2-3",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "neuron",
+   "parent": "ecto",
+   "name": "neuron",
+   "cl": "CL:0000540",
+   "kind": "cell",
+   "quote": {
+    "quote": "When a neuron is sufficiently stimulated, it generates an action potential that propagates down the axon towards the synapse.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 170",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "id": "keratinocyte",
+   "parent": "ecto",
+   "name": "keratinocyte",
+   "cl": "CL:0000312",
+   "kind": "cell",
+   "quote": {
+    "quote": "It is mitotically active and contains melanocytes, a single row of keratinocytes, and stem cells.",
+    "src": "Histology, Skin",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "hsc",
+   "parent": "meso",
+   "name": "hematopoietic stem cell",
+   "cl": "CL:0000037",
+   "kind": "multipotent stem",
+   "quote": {
+    "quote": "Sometimes referred to as erythroid/myeloid progenitors, these cells serve as a transitional population between primitive erythropoiesis and hematopoiesis derived from hematopoietic stem cells (HSCs).",
+    "src": "Embryology, Hematopoiesis",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "msc",
+   "parent": "meso",
+   "name": "mesenchymal stem cell",
+   "cl": "CL:0000134",
+   "kind": "multipotent stem",
+   "quote": {
+    "quote": "Each of these processes begins with a mesenchymal tissue precursor, but how it transforms into bone differs.",
+    "src": "Embryology, Bone Ossification",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "cardiomyocyte",
+   "parent": "meso",
+   "name": "cardiac muscle cell",
+   "cl": "CL:0000746",
+   "kind": "cell",
+   "quote": {
+    "quote": "The fibrous skeleton, cardiac muscle, and impulse conduction system constitute the basic framework of the heart.",
+    "src": "Histology, Heart",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "osteoblast",
+   "parent": "msc",
+   "name": "osteoblast",
+   "cl": "CL:0000062",
+   "kind": "cell",
+   "quote": {
+    "quote": "Osteoblasts are colloquially referred to as cells that \"build\" bone.",
+    "src": "Histology, Osteoblasts",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "myeloid",
+   "parent": "hsc",
+   "name": "common myeloid progenitor",
+   "cl": "CL:0000049",
+   "kind": "progenitor",
+   "quote": {
+    "quote": "These cells contribute to the formation of blood islands—structures in which centrally located cells differentiate into erythroid and myeloid lineages, while peripheral cells become endothelial cells that organize into vascular channels.",
+    "src": "Embryology, Hematopoiesis",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "lymphoid",
+   "parent": "hsc",
+   "name": "common lymphoid progenitor",
+   "cl": "CL:0000051",
+   "kind": "progenitor",
+   "quote": {
+    "quote": "One model suggests that MPPs give rise to common lymphoid (CLP) and myeloid (CMP) progenitors.",
+    "src": "Embryology, Hematopoiesis",
+    "section": "Cellular",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "erythrocyte",
+   "parent": "myeloid",
+   "name": "erythrocyte",
+   "cl": "CL:0000232",
+   "kind": "cell",
+   "quote": {
+    "quote": "Erythrocytes, red blood cells (RBC), are the functional components of blood responsible for transporting gases and nutrients throughout the human body.",
+    "src": "Histology, Red Blood Cell",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "platelet",
+   "parent": "myeloid",
+   "name": "platelet",
+   "cl": "CL:0000233",
+   "kind": "cell",
+   "quote": {
+    "quote": "Platelets are most commonly visualized via a peripheral blood film.",
+    "src": "Histology, Platelets",
+    "section": "Tissue Preparation",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "neutrophil",
+   "parent": "myeloid",
+   "name": "neutrophil",
+   "cl": "CL:0000775",
+   "kind": "cell",
+   "quote": {
+    "quote": "Neutrophils are 12 to 15 µm in diameter and have multi-lobed nuclei typically consisting of 3 to 5 segments joined by thin strands or isthmuses.",
+    "src": "Histology, White Blood Cell",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "macrophage",
+   "parent": "myeloid",
+   "name": "macrophage",
+   "cl": "CL:0000235",
+   "kind": "cell",
+   "quote": {
+    "quote": "Alveolar macrophages are relatively large cells, typically ranging between 15 μm and 21 μm in diameter, which allows them to engulf larger pathogens, debris, and particulate matter.",
+    "src": "Histology, Alveolar Macrophages",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "tcell",
+   "parent": "lymphoid",
+   "name": "T cell",
+   "cl": "CL:0000084",
+   "kind": "cell",
+   "quote": {
+    "quote": "T cells are a diverse and important group of lymphocytes that mature and undergo a positive and negative selection processes in the thymus.",
+    "src": "Histology, T-Cell Lymphocyte",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "bcell",
+   "parent": "lymphoid",
+   "name": "B cell",
+   "cl": "CL:0000236",
+   "kind": "cell",
+   "quote": {
+    "quote": "B cells are predominantly found in the cortex of lymph nodes and form part of the B-cell follicles, which can be classified into 2 types.",
+    "src": "Histology, B-Cell Lymphocyte",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "hepatocyte",
+   "parent": "endo",
+   "name": "hepatocyte",
+   "cl": "CL:0000182",
+   "kind": "cell",
+   "quote": {
+    "quote": "Increased intraluminal pressure eventually overwhelms biliary canaliculi in the liver.",
+    "src": "Embryology, Pancreas",
+    "section": "Pathophysiology",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  }
+ ],
+ "sources": {
+  "library": "OpenStax CC BY-NC-SA 4.0; StatPearls CC BY-NC-ND 4.0",
+  "cell_ontology": "Cell Ontology CC BY 4.0, release 2026-11-13"
+ }
+}

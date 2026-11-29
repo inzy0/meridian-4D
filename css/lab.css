@@ -1059,3 +1059,26 @@ blockquote.q footer { font-size: 11px; color: var(--muted); margin-top: 4px; }
 #ax-id { flex: 1 1 160px; min-width: 120px; }
 .ax-frame iframe { width: 100%; height: 72vh; border: 1px solid rgba(255,255,255,.12); border-radius: 10px; background: #fff; }
 .ax-frame.tall iframe { height: 92vh; }
+
+/* Life: molecule -> human */
+.life-head h1 { margin: 6px 0; } .life-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.life-nav a { padding: 3px 12px; border-radius: 999px; background: rgba(125,207,255,.12); font-size: 13px; }
+.life-sec { border-color: rgba(125,207,255,.3); }
+.life-ladder { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0; }
+.life-rung { display: flex; align-items: center; gap: 7px; padding: 7px 12px; border-radius: 10px; border: 1px solid var(--c); background: color-mix(in srgb, var(--c) 14%, transparent); color: var(--ink, #e6edf6); cursor: pointer; }
+.life-rung.on { background: color-mix(in srgb, var(--c) 32%, transparent); box-shadow: 0 0 0 2px var(--c) inset; }
+.life-rung .life-ic { font-size: 18px; } .life-up { color: var(--muted); font-size: 14px; }
+.life-k { display: inline-block; padding: 0 8px; border-radius: 999px; font-size: 11px; background: color-mix(in srgb, var(--c) 28%, transparent); border: 1px solid var(--c); margin: 0 2px; }
+.life-q { margin: 5px 0; padding: 5px 10px; border-left: 3px solid rgba(125,207,255,.55); font-size: 13px; }
+.life-q cite { display: block; font-size: 11px; color: var(--muted); font-style: normal; margin-top: 3px; }
+.life-detail { margin-top: 10px; padding: 10px; border-radius: 10px; background: rgba(255,255,255,.04); }
+.life-detail:empty { display: none; }
+.life-tree-wrap { overflow-x: auto; padding: 6px 0; } .life-tree-svg { min-width: 760px; height: auto; max-width: 100%; }
+.life-edge { fill: none; stroke: rgba(255,255,255,.22); stroke-width: 1.5; }
+.life-node { cursor: pointer; } .life-node text { fill: var(--ink, #e6edf6); font-size: 12px; dominant-baseline: middle; }
+.life-node:hover circle, .life-node.sel circle { stroke: #fff; stroke-width: 2.5; }
+.life-node.sel text { font-weight: 700; }
+.life-timeline { list-style: none; padding: 0; margin: 8px 0; border-left: 2px solid rgba(125,207,255,.35); }
+.life-timeline li { position: relative; padding: 4px 0 10px 16px; }
+.life-timeline li::before { content: ''; position: absolute; left: -7px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: #7dcfff; }
+.life-when { display: inline-block; font-size: 11px; font-weight: 700; color: #7dcfff; }
