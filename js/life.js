@@ -28,19 +28,20 @@ function treeSvg(D) {
   const assignLeaf = (n) => { if (!n.children.length) { n.row = leafY++; } else { n.children.forEach(assignLeaf); n.row = (n.children[0].row + n.children[n.children.length - 1].row) / 2; } };
   roots.forEach((r) => { depth(r); });
   leafY = 0; roots.forEach(assignLeaf);
-  const COLW = 176, ROWH = 46, R = 8; const maxD = Math.max(...D.tree.map((n) => n.d || 0));
-  const W = (maxD + 1) * COLW + 40, H = leafY * ROWH + 30;
-  const X = (n) => 20 + n.d * COLW, Y = (n) => 20 + n.row * ROWH;
+  const ROWH = 44, R = 8; const maxD = Math.max(...D.tree.map((n) => n.d || 0));
+  const colX = []; let cx = 20; for (let d = 0; d <= maxD; d++) { colX[d] = cx; cx += d < 2 ? 104 : 178; }  // tighten sparse early columns
+  const W = cx + 40, H = leafY * ROWH + 30;
+  const X = (n) => colX[n.d], Y = (n) => 20 + n.row * ROWH;
   const nodes = Object.values(byId), lines = [];
   nodes.forEach((n) => n.children.forEach((c) => lines.push(`<path d="M${X(n) + 70} ${Y(n)} C${X(n) + 130} ${Y(n)}, ${X(c) - 60} ${Y(c)}, ${X(c)} ${Y(c)}" class="life-edge"/>`)));
   const dots = nodes.map((n) => `<g class="life-node" data-node="${n.id}" transform="translate(${X(n)},${Y(n)})">
     <circle r="${R}" fill="${KIND[n.kind] || '#9ece6a'}"/><text x="${R + 6}" y="4">${esc(n.name)}</text></g>`).join('');
-  return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" class="life-tree-svg" role="img" aria-label="Cell family tree">${lines.join('')}${dots}</svg>`;
+  return `<svg viewBox="0 0 ${W} ${H}" class="life-tree-svg" role="img" aria-label="Cell family tree">${lines.join('')}${dots}</svg>`;
 }
 
 function tree(D) {
   return `<section class="card life-sec" id="life-tree"><div class="card-h"><h2>🌳 Cell family tree</h2><small>one stem cell → every cell type</small></div>
-    <p class="fine">From one fertilised cell, divisions branch into the three germ layers and then into every specialised cell. Colours mark potency: <span class="life-k" style="--c:#ff9e64">totipotent</span> <span class="life-k" style="--c:#f7768e">pluripotent</span> <span class="life-k" style="--c:#bb9af7">germ layer</span> <span class="life-k" style="--c:#7dcfff">stem</span> <span class="life-k" style="--c:#7aa2f7">progenitor</span> <span class="life-k" style="--c:#9ece6a">specialised cell</span>. Tap a node for its sourced description and Cell Ontology ID. Scroll inside the box to explore the whole tree. Cell names and IDs are from the Cell Ontology; this is a sourced teaching subset (${D.tree.length} cell types), not every one of the body's ~200.</p>
+    <p class="fine">From one fertilised cell, divisions branch into the three germ layers and then into every specialised cell. Colours mark potency: <span class="life-k" style="--c:#ff9e64">totipotent</span> <span class="life-k" style="--c:#f7768e">pluripotent</span> <span class="life-k" style="--c:#bb9af7">germ layer</span> <span class="life-k" style="--c:#7dcfff">stem</span> <span class="life-k" style="--c:#7aa2f7">progenitor</span> <span class="life-k" style="--c:#9ece6a">specialised cell</span>. The whole tree is shown at once (scroll sideways on a narrow screen). Tap a node for its sourced description and Cell Ontology ID. Cell names and IDs are from the Cell Ontology; this is a sourced teaching subset (${D.tree.length} cell types), not every one of the body's ~200.</p>
     <div class="life-tree-wrap">${treeSvg(D)}</div>
     <div id="life-node-detail" class="life-detail"></div></section>`;
 }

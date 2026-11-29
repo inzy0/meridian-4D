@@ -1073,8 +1073,8 @@ blockquote.q footer { font-size: 11px; color: var(--muted); margin-top: 4px; }
 .life-q cite { display: block; font-size: 11px; color: var(--muted); font-style: normal; margin-top: 3px; }
 .life-detail { margin-top: 10px; padding: 10px; border-radius: 10px; background: rgba(255,255,255,.04); }
 .life-detail:empty { display: none; }
-.life-tree-wrap { overflow: auto; max-height: 74vh; padding: 6px 0; border: 1px solid rgba(255,255,255,.08); border-radius: 10px; -webkit-overflow-scrolling: touch; } .life-tree-svg { display: block; max-width: none; }
-.life-edge { fill: none; stroke: rgba(255,255,255,.22); stroke-width: 1.5; }
+.life-tree-wrap { overflow-x: auto; padding: 6px 0; border: 1px solid rgba(255,255,255,.08); border-radius: 10px; -webkit-overflow-scrolling: touch; } .life-tree-svg { display: block; width: 100%; min-width: 820px; max-width: 1180px; height: auto; margin: 0 auto; }
+.life-edge { fill: none; stroke: rgba(255,255,255,.32); stroke-width: 1.5; }
 .life-node { cursor: pointer; } .life-node text { fill: var(--ink, #e6edf6); font-size: 12px; dominant-baseline: middle; }
 .life-node:hover circle, .life-node.sel circle { stroke: #fff; stroke-width: 2.5; }
 .life-node.sel text { font-weight: 700; }
