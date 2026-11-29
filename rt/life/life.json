@@ -165,9 +165,10 @@
  ],
  "embryo": [
   {
-   "when": "Day 0",
+   "phase": "Embryonic",
+   "when": "Day 1",
    "title": "Fertilisation",
-   "theme": "single cell",
+   "anim": "zygote",
    "quote": {
     "quote": "Fertilization is a complex multi-step process that is complete in 24 hours.",
     "src": "Embryology, Fertilization",
@@ -176,31 +177,58 @@
    }
   },
   {
-   "when": "Week 1",
-   "title": "Cleavage & blastocyst",
-   "theme": "cleavage",
+   "phase": "Embryonic",
+   "when": "Days 1-3",
+   "title": "Cleavage divisions",
+   "anim": "cleave",
    "quote": {
-    "quote": "Important events that occur during the first week of human embryonic development include gamete approximation, contact and fusion of gametes, fertilization, mitotic cleavage of the blastomere, morula formation, blastocyst formation, and implantation of the blastocyst.",
+    "quote": "Finally, there is an initiation of the cleavage of the zygote.",
     "src": "Embryology, Week 1",
-    "section": "Introduction",
+    "section": "Cellular",
     "licence": "CC BY-NC-ND 4.0"
    }
   },
   {
-   "when": "Week 1",
-   "title": "Implantation begins",
-   "theme": "blastocyst",
+   "phase": "Embryonic",
+   "when": "Day 4",
+   "title": "Morula",
+   "anim": "morula",
    "quote": {
-    "quote": "Important events that occur during the first week of human embryonic development include gamete approximation, contact and fusion of gametes, fertilization, mitotic cleavage of the blastomere, morula formation, blastocyst formation, and implantation of the blastocyst.",
+    "quote": "Morula Formation: The morula appears approximately four days after fertilization and first appears as a 16- to 32-celled mass still surrounded by the zona pellucida.",
     "src": "Embryology, Week 1",
-    "section": "Introduction",
+    "section": "Development",
     "licence": "CC BY-NC-ND 4.0"
    }
   },
   {
+   "phase": "Embryonic",
+   "when": "Days 5-6",
+   "title": "Blastocyst",
+   "anim": "blastocyst",
+   "quote": {
+    "quote": "Blastocyst Formation: By the blastocyst stage (approximately day five after fertilization), the embryo has reached 50 to 150 cells and starts to strain at the confines of the zona pellucida.",
+    "src": "Embryology, Week 1",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "phase": "Embryonic",
+   "when": "Days 6-10",
+   "title": "Implantation",
+   "anim": "implant",
+   "quote": {
+    "quote": "Apposition of the Blastocyst: Implantation is the process of the blastocyst embedding into the endometrial lining of the uterus, which typically occurs in Week 2 of development.",
+    "src": "Embryology, Week 1",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "phase": "Embryonic",
    "when": "Week 2",
-   "title": "Bilaminar disc",
-   "theme": "two layers",
+   "title": "Bilaminar disc (two layers)",
+   "anim": "",
    "quote": {
     "quote": "Bilaminar Disc Formation Similar to the outer trophoblast layer, the inner cell mass also differentiates to generate a bilaminar disc composed of the hypoblast and epiblast.",
     "src": "Embryology, Week 2-3",
@@ -209,20 +237,34 @@
    }
   },
   {
+   "phase": "Embryonic",
    "when": "Week 3",
-   "title": "Gastrulation (three germ layers)",
-   "theme": "ectoderm mesoderm endoderm",
+   "title": "Gastrulation: the primitive streak",
+   "anim": "",
    "quote": {
-    "quote": "Gastrulation is a complex process involving the embryo reorganizing itself to generate the three embryonic germ layers, endoderm, mesoderm, and ectoderm.",
-    "src": "Embryology, Week 2-3",
-    "section": "Development",
+    "quote": "Gastrulation is a critical process during week 3 of human development.",
+    "src": "Embryology, Gastrulation",
+    "section": "Introduction",
     "licence": "CC BY-NC-ND 4.0"
    }
   },
   {
+   "phase": "Embryonic",
    "when": "Week 3",
-   "title": "Neurulation",
-   "theme": "ectoderm",
+   "title": "Three germ layers form",
+   "anim": "",
+   "quote": {
+    "quote": "In triploblastic organisms such as reptiles, birds, and mammals, gastrulation results in a 3-layered organism composed of endoderm, mesoderm, and ectoderm.",
+    "src": "Embryology, Gastrulation",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "phase": "Embryonic",
+   "when": "Week 3",
+   "title": "Neural plate & neural tube",
+   "anim": "",
    "quote": {
     "quote": "Cells situated ventrally in each somite de-epithelise to form sclerotome, which migrates around the notochord and neural tube to differentiate into the bones of the axial skeleton. Similarly, the myotome also de-epithelializes to form skeletal muscle, with the remaining dermatome forming the dermis of the skin.",
     "src": "Embryology, Week 2-3",
@@ -231,14 +273,87 @@
    }
   },
   {
-   "when": "Weeks 3-8",
-   "title": "Organogenesis (organs form)",
-   "theme": "organs form",
+   "phase": "Embryonic",
+   "when": "Weeks 4-8",
+   "title": "Organogenesis: organs take shape",
+   "anim": "",
    "quote": {
     "quote": "The transformation of a single cell into a complex multicellular organism is an intricate, fascinating process, entailing a series of rapid cell divisions and differentiation.",
     "src": "Embryology, Week 2-3",
     "section": "Introduction",
     "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "phase": "Fetal",
+   "when": "Weeks 9-12",
+   "title": "Brain expands, body elongates",
+   "anim": "",
+   "quote": {
+    "quote": "Other Organ Systems During weeks 9–12 of fetal development, the brain continues to expand, the body elongates, and ossification continues.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 1288",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "phase": "Fetal",
+   "when": "Weeks 13-16",
+   "title": "Sensory organs develop",
+   "anim": "",
+   "quote": {
+    "quote": "Weeks 13–16 are marked by sensory organ development.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 1288",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "phase": "Fetal",
+   "when": "Weeks 16-20",
+   "title": "Quickening: movements felt",
+   "anim": "",
+   "quote": {
+    "quote": "During approximately weeks 16–20, as the fetus grows and limb movements become more powerful, the pregnant person may begin to feel quickening, or fetal movements.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 1288",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "phase": "Fetal",
+   "when": "Weeks 17-20",
+   "title": "Vernix and lanugo",
+   "anim": "",
+   "quote": {
+    "quote": "A silky hair called lanugo also covers the skin during weeks 17–20, but it is shed as the fetus continues to grow.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 1288",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "phase": "Fetal",
+   "when": "Weeks 21-30",
+   "title": "Rapid weight gain",
+   "anim": "",
+   "quote": {
+    "quote": "Developmental weeks 21–30 are characterized by rapid weight gain, which is important for maintaining a stable body temperature after birth.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 1288",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "phase": "Fetal",
+   "when": "Week 31-birth",
+   "title": "Fat fills out, skin matures",
+   "anim": "",
+   "quote": {
+    "quote": "The added fat fills out the hypodermis, and the skin transitions from red and wrinkled to soft and pink.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 1288",
+    "licence": "CC BY-NC-SA 4.0"
    }
   }
  ],
@@ -246,27 +361,45 @@
   {
    "layer": "Ectoderm",
    "quote": {
-    "quote": "Gastrulation is a complex process involving the embryo reorganizing itself to generate the three embryonic germ layers, endoderm, mesoderm, and ectoderm.",
-    "src": "Embryology, Week 2-3",
-    "section": "Development",
+    "quote": "The ectoderm is the outer layer of the embryo, which gives rise to the external ectoderm (epidermis, hair, nails) and the neuroectoderm (neural crest and neural tube), along with the lens of the eyes and the inner ear.",
+    "src": "Embryology, Gastrulation",
+    "section": "Function",
+    "licence": "CC BY-NC-ND 4.0"
+   },
+   "becomes": {
+    "quote": "The ectoderm is the outer layer of the embryo, which gives rise to the external ectoderm (epidermis, hair, nails) and the neuroectoderm (neural crest and neural tube), along with the lens of the eyes and the inner ear.",
+    "src": "Embryology, Gastrulation",
+    "section": "Function",
     "licence": "CC BY-NC-ND 4.0"
    }
   },
   {
    "layer": "Mesoderm",
    "quote": {
-    "quote": "The epiblast will later differentiate into embryonic germ layers, the amniotic membrane and extraembryonic mesoderm.",
-    "src": "Embryology, Week 2-3",
-    "section": "Development",
+    "quote": "The mesoderm gives rise to the musculoskeletal system, including its connective tissue, the non-epidermal portions of the integumentary system, the circulatory system, the kidney, and the internal sex organs.",
+    "src": "Embryology, Gastrulation",
+    "section": "Function",
+    "licence": "CC BY-NC-ND 4.0"
+   },
+   "becomes": {
+    "quote": "The mesoderm gives rise to the musculoskeletal system, including its connective tissue, the non-epidermal portions of the integumentary system, the circulatory system, the kidney, and the internal sex organs.",
+    "src": "Embryology, Gastrulation",
+    "section": "Function",
     "licence": "CC BY-NC-ND 4.0"
    }
   },
   {
    "layer": "Endoderm",
    "quote": {
-    "quote": "The hypoblast spreads along the cytotrophoblast lining the blastocoel to form an extraembryonic coelom, the yolk sac, enclosed by a layer of extraembryonic endodermal cells known as Heuser’s membrane.",
-    "src": "Embryology, Week 2-3",
-    "section": "Development",
+    "quote": "The endoderm is the innermost layer, which gives rise to the gastrointestinal tract, the lining of the gut, the liver, the pancreas, and portions of the lungs and glandular tissues.",
+    "src": "Embryology, Gastrulation",
+    "section": "Function",
+    "licence": "CC BY-NC-ND 4.0"
+   },
+   "becomes": {
+    "quote": "The endoderm is the innermost layer, which gives rise to the gastrointestinal tract, the lining of the gut, the liver, the pancreas, and portions of the lungs and glandular tissues.",
+    "src": "Embryology, Gastrulation",
+    "section": "Function",
     "licence": "CC BY-NC-ND 4.0"
    }
   }
@@ -293,12 +426,22 @@
    }
   },
   {
+   "class": "Enzymes",
+   "icon": "⚗️",
+   "quote": {
+    "quote": "Enzymes are critical to the body’s healthy functioning.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 72",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
    "class": "Carbohydrates",
    "icon": "🍞",
    "quote": {
-    "quote": "The energy-yielding nutrients are primarily carbohydrates and lipids, while proteins mainly supply the amino acids that are the building blocks of the body itself.",
+    "quote": "Carbohydrates are referred to as saccharides, a word meaning “sugars.” Three forms are important in the body.",
     "src": "Anatomy and Physiology 2e",
-    "section": "p. 33",
+    "section": "p. 80",
     "licence": "CC BY-NC-SA 4.0"
    }
   },
@@ -306,9 +449,9 @@
    "class": "Lipids (fats)",
    "icon": "🧈",
    "quote": {
-    "quote": "The energy-yielding nutrients are primarily carbohydrates and lipids, while proteins mainly supply the amino acids that are the building blocks of the body itself.",
+    "quote": "In fact, phospholipids are similar in structure to triglycerides.",
     "src": "Anatomy and Physiology 2e",
-    "section": "p. 33",
+    "section": "p. 85",
     "licence": "CC BY-NC-SA 4.0"
    }
   },
@@ -316,9 +459,29 @@
    "class": "Nucleic acids",
    "icon": "🔗",
    "quote": {
-    "quote": "A nucleotide is one of a class of organic compounds composed of three subunits: • one or more phosphate groups • a pentose sugar: either deoxyribose or ribose • a nitrogen-containing base: adenine, cytosine, guanine, thymine, or uracil Nucleotides can be assembled into nucleic acids (DNA or RNA) or the energy compound adenosine triphosphate.",
+    "quote": "Nucleic acids are present in most of the foods you eat.",
     "src": "Anatomy and Physiology 2e",
-    "section": "p. 90",
+    "section": "p. 1104",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "class": "Energy (ATP)",
+   "icon": "⚡",
+   "quote": {
+    "quote": "Every cell in your body makes use of a chemical compound, adenosine triphosphate (ATP), to store and release energy.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 31",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "class": "Hormones",
+   "icon": "🧫",
+   "quote": {
+    "quote": "When the level of a hormone is chronically reduced, target cells engage in upregulation to increase their number of receptors.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 705",
     "licence": "CC BY-NC-SA 4.0"
    }
   },
@@ -465,6 +628,32 @@
    }
   },
   {
+   "id": "chondrocyte",
+   "parent": "msc",
+   "name": "chondrocyte",
+   "cl": "CL:0000138",
+   "kind": "cell",
+   "quote": {
+    "quote": "It begins when mesoderm-derived mesenchymal cells differentiate into chondrocytes.",
+    "src": "Embryology, Bone Ossification",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "fibroblast",
+   "parent": "msc",
+   "name": "fibroblast",
+   "cl": "CL:0000057",
+   "kind": "cell",
+   "quote": {
+    "quote": "The fibroblast is one of the most abundant cell types present in the stroma.",
+    "src": "Histology, Fibroblast",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
    "id": "osteoblast",
    "parent": "msc",
    "name": "osteoblast",
@@ -473,6 +662,32 @@
    "quote": {
     "quote": "Osteoblasts are colloquially referred to as cells that \"build\" bone.",
     "src": "Histology, Osteoblasts",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "skeletalmuscle",
+   "parent": "meso",
+   "name": "skeletal muscle fiber",
+   "cl": "CL:0008002",
+   "kind": "cell",
+   "quote": {
+    "quote": "The three main types of muscle tissue are skeletal, cardiac, and smooth muscle. Skeletal muscle attaches to the bone by tendons, and together they produce all body movements.",
+    "src": "Anatomy, Skeletal Muscle",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "smoothmuscle",
+   "parent": "meso",
+   "name": "smooth muscle cell",
+   "cl": "CL:0000192",
+   "kind": "cell",
+   "quote": {
+    "quote": "Smooth muscle is found throughout the body, where it serves a variety of functions.",
+    "src": "Anatomy, Smooth Muscle",
     "section": "Introduction",
     "licence": "CC BY-NC-ND 4.0"
    }
@@ -517,8 +732,21 @@
    }
   },
   {
-   "id": "platelet",
+   "id": "megakaryocyte",
    "parent": "myeloid",
+   "name": "megakaryocyte",
+   "cl": "CL:0000556",
+   "kind": "cell",
+   "quote": {
+    "quote": "This wave results primarily in the formation of EryP cells, megakaryocytes, macrophages, and endothelial cells. EryP cells are larger than their progenitors, retain nuclei, express embryonic globins, and are restricted to the yolk sac.",
+    "src": "Embryology, Hematopoiesis",
+    "section": "Development",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "platelet",
+   "parent": "megakaryocyte",
    "name": "platelet",
    "cl": "CL:0000233",
    "kind": "cell",
@@ -543,8 +771,47 @@
    }
   },
   {
-   "id": "macrophage",
+   "id": "eosinophil",
    "parent": "myeloid",
+   "name": "eosinophil",
+   "cl": "CL:0000771",
+   "kind": "cell",
+   "quote": {
+    "quote": "Neutrophils, basophils, and eosinophils are all granulocytes.",
+    "src": "Histology, White Blood Cell",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "basophil",
+   "parent": "myeloid",
+   "name": "basophil",
+   "cl": "CL:0000767",
+   "kind": "cell",
+   "quote": {
+    "quote": "Neutrophils, basophils, and eosinophils are all granulocytes.",
+    "src": "Histology, White Blood Cell",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "monocyte",
+   "parent": "myeloid",
+   "name": "monocyte",
+   "cl": "CL:0000576",
+   "kind": "cell",
+   "quote": {
+    "quote": "All cells from the mononuclear phagocyte system originate from hematopoietic stem cells in the bone marrow, which give rise to both myeloid and lymphoid progenitors. Common myeloid progenitors differentiate into various myeloid cells, including granulocyte-monocyte progenitors, which further develop into monocytes.",
+    "src": "Histology, Alveolar Macrophages",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "macrophage",
+   "parent": "monocyte",
    "name": "macrophage",
    "cl": "CL:0000235",
    "kind": "cell",
@@ -552,6 +819,19 @@
     "quote": "Alveolar macrophages are relatively large cells, typically ranging between 15 μm and 21 μm in diameter, which allows them to engulf larger pathogens, debris, and particulate matter.",
     "src": "Histology, Alveolar Macrophages",
     "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "mastcell",
+   "parent": "myeloid",
+   "name": "mast cell",
+   "cl": "CL:0000097",
+   "kind": "cell",
+   "quote": {
+    "quote": "Mast cells are immune cells derived from the myeloid lineage.",
+    "src": "Histology, Mast Cells",
+    "section": "Introduction",
     "licence": "CC BY-NC-ND 4.0"
    }
   },
@@ -582,6 +862,58 @@
    }
   },
   {
+   "id": "plasma",
+   "parent": "bcell",
+   "name": "plasma cell",
+   "cl": "CL:0000786",
+   "kind": "cell",
+   "quote": {
+    "quote": "CD19 and C20 are expressed in all cells of the B-cell lineage except plasma cells.",
+    "src": "Histology, B-Cell Lymphocyte",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "astrocyte",
+   "parent": "ecto",
+   "name": "astrocyte",
+   "cl": "CL:0000127",
+   "kind": "cell",
+   "quote": {
+    "quote": "Astrocytes are a subtype of glial cells that make up the majority of cells in the human central nervous system (CNS).",
+    "src": "Histology, Astrocytes",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "schwann",
+   "parent": "ecto",
+   "name": "Schwann cell",
+   "cl": "CL:0002573",
+   "kind": "cell",
+   "quote": {
+    "quote": "Schwann cells embryologically derive from the neural crest.",
+    "src": "Histology, Schwann Cells",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "melanocyte",
+   "parent": "ecto",
+   "name": "melanocyte",
+   "cl": "CL:0000148",
+   "kind": "cell",
+   "quote": {
+    "quote": "It is mitotically active and contains melanocytes, a single row of keratinocytes, and stem cells.",
+    "src": "Histology, Skin",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
    "id": "hepatocyte",
    "parent": "endo",
    "name": "hepatocyte",
@@ -591,6 +923,19 @@
     "quote": "Increased intraluminal pressure eventually overwhelms biliary canaliculi in the liver.",
     "src": "Embryology, Pancreas",
     "section": "Pathophysiology",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "enterocyte",
+   "parent": "endo",
+   "name": "enterocyte",
+   "cl": "CL:0019033",
+   "kind": "cell",
+   "quote": {
+    "quote": "The lamina propria supports enterocyte functions and facilitates immune surveillance and defense against pathogens.",
+    "src": "Anatomy, Abdomen and Pelvis, Small Intestine",
+    "section": "Structure and Function",
     "licence": "CC BY-NC-ND 4.0"
    }
   }
