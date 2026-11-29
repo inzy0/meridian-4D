@@ -1120,6 +1120,253 @@
     "section": "Introduction",
     "licence": "CC BY-NC-ND 4.0"
    }
+  },
+  {
+   "id": "oocyte",
+   "parent": "icm",
+   "name": "oocyte",
+   "cl": "CL:0000023",
+   "kind": "germ cell",
+   "quote": {
+    "quote": "Approximately 100 to 300 million sperm are produced each day, whereas females typically ovulate only one oocyte per month.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 1237",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "id": "oligodendrocyte",
+   "parent": "ecto",
+   "name": "oligodendrocyte",
+   "cl": "CL:0000128",
+   "kind": "cell",
+   "quote": {
+    "quote": "Interfascicular oligodendrocytes are those between myelinated axons, and satellite oligodendrocytes are prevalent in gray matter and are those adjacent to cell bodies.",
+    "src": "Histology, Glial Cells",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "ependymal",
+   "parent": "ecto",
+   "name": "ependymal cell",
+   "cl": "CL:0000065",
+   "kind": "cell",
+   "quote": {
+    "quote": "Ependymal cells are epithelial cells that line the ventricular system.",
+    "src": "Histology, Glial Cells",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "purkinje",
+   "parent": "neuron",
+   "name": "Purkinje cell",
+   "cl": "CL:0000121",
+   "kind": "cell",
+   "quote": {
+    "quote": "Purkinje cells are a unique type of neuron-specific to the cerebellar cortex.",
+    "src": "Histology, Purkinje Cells",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "osteocyte",
+   "parent": "osteoblast",
+   "name": "osteocyte",
+   "cl": "CL:0000137",
+   "kind": "cell",
+   "quote": {
+    "quote": "Osteocytes are one of the four kinds of bone cells.",
+    "src": "Histology, Osteocytes",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "adipocyte",
+   "parent": "msc",
+   "name": "adipocyte",
+   "cl": "CL:0000136",
+   "kind": "cell",
+   "quote": {
+    "quote": "The insulin signals skeletal muscle fibers, fat cells (adipocytes), and liver cells to take up the excess glucose, removing it from the bloodstream.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 37",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "id": "endothelial",
+   "parent": "meso",
+   "name": "endothelial cell",
+   "cl": "CL:0000115",
+   "kind": "cell",
+   "quote": {
+    "quote": "The tunica intima is primarily defined by a single layer of simple squamous endothelial cells that is the innermost layer of any vessel.",
+    "src": "Histology, Blood Vascular System",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "leydig",
+   "parent": "meso",
+   "name": "Leydig cell",
+   "cl": "CL:0000178",
+   "kind": "cell",
+   "quote": {
+    "quote": "Leydig cells are essential and crucial cells located in the testes of the male gonads.",
+    "src": "Histology, Leydig Cells",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "sertoli",
+   "parent": "meso",
+   "name": "Sertoli cell",
+   "cl": "CL:0000216",
+   "kind": "cell",
+   "quote": {
+    "quote": "Sertoli cells are present in the seminiferous tubules of the male gonads, the testes.",
+    "src": "Histology, Sertoli Cell",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "pneumo1",
+   "parent": "endo",
+   "name": "type I pneumocyte",
+   "cl": "CL:0002062",
+   "kind": "cell",
+   "quote": {
+    "quote": "Type I pneumocytes cover 70% of the internal surface of each alveolus.",
+    "src": "Histology, Alveolar Cells",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "pneumo2",
+   "parent": "endo",
+   "name": "type II pneumocyte",
+   "cl": "CL:0002063",
+   "kind": "cell",
+   "quote": {
+    "quote": "Type II pneumocytes cover 7% of the internal surface of each alveolus.",
+    "src": "Histology, Alveolar Cells",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "parietal",
+   "parent": "endo",
+   "name": "parietal cell",
+   "cl": "CL:0000162",
+   "kind": "cell",
+   "quote": {
+    "quote": "Unique to the human body due to its acid-secreting ability, the parietal cell has always been a subject of interest for scientific research.",
+    "src": "Histology, Parietal Cells",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "thyroidfollic",
+   "parent": "endo",
+   "name": "thyroid follicular cell",
+   "cl": "CL:0002258",
+   "kind": "cell",
+   "quote": {
+    "quote": "These are spherical, and the wall is made up of a large number of cuboidal cells, the follicular cells.",
+    "src": "Histology, Thyroid Gland",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "beta",
+   "parent": "endo",
+   "name": "pancreatic beta cell",
+   "cl": "CL:0000169",
+   "kind": "cell",
+   "quote": {
+    "quote": "These pancreatic beta cells respond to the increased level of blood glucose by releasing the hormone insulin into the bloodstream.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 37",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "id": "mcell",
+   "parent": "endo",
+   "name": "M cell (microfold)",
+   "cl": "CL:1000354",
+   "kind": "cell",
+   "quote": {
+    "quote": "M cells (or microfold cells, a name given due to their unique structure) are specialized intestinal epithelial cells that are primarily found overlying gut-associated lymphoid tissue (GALT) lymphoid follicles, such as the Peyer’s patches in the ileum (see Image.",
+    "src": "Histology, M Cell",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "microglia",
+   "parent": "hsc",
+   "name": "microglial cell",
+   "cl": "CL:0000129",
+   "kind": "cell",
+   "quote": {
+    "quote": "Microglia are small, relatively sparse cells, and are difficult to observe in microscopy.",
+    "src": "Histology, Glial Cells",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "osteoclast",
+   "parent": "monocyte",
+   "name": "osteoclast",
+   "cl": "CL:0000092",
+   "kind": "cell",
+   "quote": {
+    "quote": "Osteoclasts are large dome-shaped multinucleated cells comprised of fused mononuclear osteoclast progenitor cells.",
+    "src": "Histology, Osteoclasts",
+    "section": "Structure",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "kupffer",
+   "parent": "monocyte",
+   "name": "Kupffer cell",
+   "cl": "CL:0000091",
+   "kind": "cell",
+   "quote": {
+    "quote": "Kupffer cells (also known as stellate sinusoidal macrophages or Kupffer-Browicz cells) are macrophages found in the sinusoids of the liver.",
+    "src": "Histology, Kupffer Cell",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "ctl",
+   "parent": "tcell",
+   "name": "cytotoxic T cell",
+   "cl": "CL:0000910",
+   "kind": "cell",
+   "quote": {
+    "quote": "There are two classes of T-lymphocytes, helper and cytotoxic T-cells, also called CD4+ and CD8+ T-cells, respectively.",
+    "src": "Histology, Cytotoxic T Cells",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
   }
  ],
  "sources": {

@@ -28,19 +28,19 @@ function treeSvg(D) {
   const assignLeaf = (n) => { if (!n.children.length) { n.row = leafY++; } else { n.children.forEach(assignLeaf); n.row = (n.children[0].row + n.children[n.children.length - 1].row) / 2; } };
   roots.forEach((r) => { depth(r); });
   leafY = 0; roots.forEach(assignLeaf);
-  const COLW = 190, ROWH = 54, R = 9; const maxD = Math.max(...D.tree.map((n) => n.d || 0));
+  const COLW = 176, ROWH = 46, R = 8; const maxD = Math.max(...D.tree.map((n) => n.d || 0));
   const W = (maxD + 1) * COLW + 40, H = leafY * ROWH + 30;
   const X = (n) => 20 + n.d * COLW, Y = (n) => 20 + n.row * ROWH;
   const nodes = Object.values(byId), lines = [];
   nodes.forEach((n) => n.children.forEach((c) => lines.push(`<path d="M${X(n) + 70} ${Y(n)} C${X(n) + 130} ${Y(n)}, ${X(c) - 60} ${Y(c)}, ${X(c)} ${Y(c)}" class="life-edge"/>`)));
   const dots = nodes.map((n) => `<g class="life-node" data-node="${n.id}" transform="translate(${X(n)},${Y(n)})">
     <circle r="${R}" fill="${KIND[n.kind] || '#9ece6a'}"/><text x="${R + 6}" y="4">${esc(n.name)}</text></g>`).join('');
-  return `<svg viewBox="0 0 ${W} ${H}" class="life-tree-svg" role="img" aria-label="Cell family tree">${lines.join('')}${dots}</svg>`;
+  return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" class="life-tree-svg" role="img" aria-label="Cell family tree">${lines.join('')}${dots}</svg>`;
 }
 
 function tree(D) {
   return `<section class="card life-sec" id="life-tree"><div class="card-h"><h2>🌳 Cell family tree</h2><small>one stem cell → every cell type</small></div>
-    <p class="fine">From one fertilised cell, divisions branch into the three germ layers and then into every specialised cell. Colours mark potency: <span class="life-k" style="--c:#ff9e64">totipotent</span> <span class="life-k" style="--c:#f7768e">pluripotent</span> <span class="life-k" style="--c:#bb9af7">germ layer</span> <span class="life-k" style="--c:#7dcfff">stem</span> <span class="life-k" style="--c:#7aa2f7">progenitor</span> <span class="life-k" style="--c:#9ece6a">specialised cell</span>. Tap a node. Cell names and IDs are from the Cell Ontology; this is a sourced teaching subset, not every one of the body's ~200 cell types.</p>
+    <p class="fine">From one fertilised cell, divisions branch into the three germ layers and then into every specialised cell. Colours mark potency: <span class="life-k" style="--c:#ff9e64">totipotent</span> <span class="life-k" style="--c:#f7768e">pluripotent</span> <span class="life-k" style="--c:#bb9af7">germ layer</span> <span class="life-k" style="--c:#7dcfff">stem</span> <span class="life-k" style="--c:#7aa2f7">progenitor</span> <span class="life-k" style="--c:#9ece6a">specialised cell</span>. Tap a node for its sourced description and Cell Ontology ID. Scroll inside the box to explore the whole tree. Cell names and IDs are from the Cell Ontology; this is a sourced teaching subset (${D.tree.length} cell types), not every one of the body's ~200.</p>
     <div class="life-tree-wrap">${treeSvg(D)}</div>
     <div id="life-node-detail" class="life-detail"></div></section>`;
 }
@@ -72,6 +72,7 @@ function embryo(D) {
   return `<section class="card life-sec" id="life-embryo"><div class="card-h"><h2>🥚 Embryology — 4D development</h2><small>one cell → a baby, across time</small></div>
     <p class="fine">Press play to watch development advance through time (the “4D” axis), or drag the slider. The drawings are schematic; every caption is quoted from a StatPearls Embryology or OpenStax chapter.</p>
     <div class="life-player"><div class="life-stage" id="life-scene">${scene(0)}</div>
+      <div class="life-vids" id="life-vids"></div>
       <div class="life-imgs" id="life-imgs"></div>
       <div class="life-stage-cap" id="life-cap"></div>
       <div class="life-controls"><button class="ghost-btn" id="life-play">▶ Play</button>
@@ -91,6 +92,18 @@ function dna(D) {
     <div class="ext-grid">${(D.pathways || []).map((x) => `<div class="ext-card"><b>${esc(x.icon)} ${esc(x.name)}</b>${quoteHtml(x.quote)}</div>`).join('')}</div></section>`;
 }
 
+function film(D, VID) {
+  const groups = Object.entries(VID || {}).filter(([, v]) => v && v.length);
+  if (!groups.length) return '';
+  const label = { mitosis: 'Cell division (mitosis)', cleavage: 'Cleavage', morula: 'Morula', blastocyst: 'Blastocyst', gastrulation: 'Gastrulation', neural: 'Neural tube', organogenesis: 'Organogenesis / beating heart', fetal20: 'Development' };
+  const n = groups.reduce((a, [, v]) => a + v.length, 0);
+  return `<section class="card life-sec" id="life-film"><div class="card-h"><h2>🎬 Development on film</h2><small>${n} openly-licensed clips</small></div>
+    <p class="fine">Real microscopy and animation clips, each checked at Wikimedia Commons to be public domain or Creative Commons (CC BY / CC BY-SA). They play in your browser; click a clip to enlarge. Many show model organisms or cultured cells — standard teaching footage for a process, not a specific human pregnancy. Education and research only.</p>
+    ${groups.map(([k, vids]) => `<h3>${esc(label[k] || k)}</h3><div class="life-vgrid">${vids.map((v) => `<figure class="life-vid">
+      <video src="/meridian-4D/rt/life/vid/${esc(v.file)}" controls preload="metadata" loop muted playsinline></video>
+      <figcaption>${esc(v.description || v.title)}${v.author ? ' · ' + esc(v.author) : ''} · <a href="${esc(v.page)}" target="_blank" rel="noopener noreferrer">${esc(v.licence)} ↗</a></figcaption></figure>`).join('')}</div>`).join('')}</section>`;
+}
+
 function heal(D) {
   if (!D.heal?.length) return '';
   return `<section class="card life-sec" id="life-heal"><div class="card-h"><h2>🩺 Disease → healing → recovery</h2><small>how the body repairs itself</small></div>
@@ -103,12 +116,15 @@ export async function startLife() {
   const D = await fetch('/meridian-4D/rt/life/life.json').then((r) => r.json()).catch(() => null);
   if (!D) { host.innerHTML = '<p class="muted">Life data not available.</p>'; return; }
   host.dataset.ok = '1';
+  const [IMG, VID] = await Promise.all([
+    fetch('/meridian-4D/rt/life/img/images.json').then((r) => r.json()).catch(() => ({})),
+    fetch('/meridian-4D/rt/life/vid/videos.json').then((r) => r.json()).catch(() => ({})),
+  ]);
+  const hasFilm = Object.values(VID || {}).some((v) => v && v.length);
   host.innerHTML = `<div class="life-head"><h1>Life: from a molecule to a human</h1>
     <p class="fine">One connected picture, basic to advanced: the levels a body is built in, the family tree of its cells, how an embryo forms, and how one genome makes every kind of molecule. Sources read ${esc(D.checked)}. Every sentence is quoted — ${esc(D.sources.library)}; cell names ${esc(D.sources.cell_ontology)}. Education and research only, not medical advice.</p>
-    <nav class="life-nav">${[['life-levels', 'Levels'], ['life-tree', 'Cell tree'], ['life-embryo', 'Embryology 4D'], ['life-dna', 'DNA → molecules'], ['life-heal', 'Healing']].map(([id, n]) => `<a href="#life/${id}">${n}</a>`).join('')}</nav></div>
-    ${levels(D)}${tree(D)}${embryo(D)}${dna(D)}${heal(D)}`;
-
-  const IMG = await fetch('/meridian-4D/rt/life/img/images.json').then((r) => r.json()).catch(() => ({}));
+    <nav class="life-nav">${[['life-levels', 'Levels'], ['life-tree', 'Cell tree'], ['life-embryo', 'Embryology 4D'], ...(hasFilm ? [['life-film', 'On film']] : []), ['life-dna', 'DNA → molecules'], ['life-heal', 'Healing']].map(([id, n]) => `<a href="#life/${id}">${n}</a>`).join('')}</nav></div>
+    ${levels(D)}${tree(D)}${embryo(D)}${film(D, VID)}${dna(D)}${heal(D)}`;
 
   const ld = host.querySelector('#life-rung-detail');
   host.querySelectorAll('.life-rung').forEach((b) => (b.onclick = () => {
@@ -134,12 +150,15 @@ export async function startLife() {
   const sceneEl = host.querySelector('#life-scene'), cap = host.querySelector('#life-cap');
   const slider = host.querySelector('#life-slider'), whenEl = host.querySelector('#life-when'), playBtn = host.querySelector('#life-play');
   let timer = null;
-  const imgsEl = host.querySelector('#life-imgs');
+  const imgsEl = host.querySelector('#life-imgs'), vidsEl = host.querySelector('#life-vids');
   const render = (i) => {
     sceneEl.innerHTML = scene(i); sceneEl.firstChild?.classList.add('enter');
     const e = D.embryo[i];
     whenEl.textContent = `${e.when} · ${e.phase}`;
     cap.innerHTML = `<b>${esc(e.title)}</b>${quoteHtml(e.quote)}`;
+    const clips = VID[e.imgkey] || [];
+    vidsEl.innerHTML = clips.map((v) => `<figure class="life-vid sm"><video src="/meridian-4D/rt/life/vid/${esc(v.file)}" autoplay loop muted playsinline preload="metadata"></video>
+      <figcaption>${esc(v.title)} · <a href="${esc(v.page)}" target="_blank" rel="noopener noreferrer">${esc(v.licence)} ↗</a></figcaption></figure>`).join('');
     const pics = IMG[e.imgkey] || [];
     imgsEl.innerHTML = pics.map((m) => `<figure class="life-fig"><img loading="lazy" src="/meridian-4D/rt/life/img/${esc(m.file)}" alt="${esc(m.title)}">
       <figcaption>${esc(m.title)}${m.author ? ' · ' + esc(m.author) : ''} · <a href="${esc(m.page)}" target="_blank" rel="noopener noreferrer">${esc(m.licence)} ↗</a></figcaption></figure>`).join('')
