@@ -169,6 +169,7 @@
    "when": "Day 1",
    "title": "Fertilisation",
    "anim": "zygote",
+   "imgkey": "zygote",
    "quote": {
     "quote": "Fertilization is a complex multi-step process that is complete in 24 hours.",
     "src": "Embryology, Fertilization",
@@ -181,6 +182,7 @@
    "when": "Days 1-3",
    "title": "Cleavage divisions",
    "anim": "cleave",
+   "imgkey": "cleavage",
    "quote": {
     "quote": "Finally, there is an initiation of the cleavage of the zygote.",
     "src": "Embryology, Week 1",
@@ -193,6 +195,7 @@
    "when": "Day 4",
    "title": "Morula",
    "anim": "morula",
+   "imgkey": "morula",
    "quote": {
     "quote": "Morula Formation: The morula appears approximately four days after fertilization and first appears as a 16- to 32-celled mass still surrounded by the zona pellucida.",
     "src": "Embryology, Week 1",
@@ -205,6 +208,7 @@
    "when": "Days 5-6",
    "title": "Blastocyst",
    "anim": "blastocyst",
+   "imgkey": "blastocyst",
    "quote": {
     "quote": "Blastocyst Formation: By the blastocyst stage (approximately day five after fertilization), the embryo has reached 50 to 150 cells and starts to strain at the confines of the zona pellucida.",
     "src": "Embryology, Week 1",
@@ -217,6 +221,7 @@
    "when": "Days 6-10",
    "title": "Implantation",
    "anim": "implant",
+   "imgkey": "implantation",
    "quote": {
     "quote": "Apposition of the Blastocyst: Implantation is the process of the blastocyst embedding into the endometrial lining of the uterus, which typically occurs in Week 2 of development.",
     "src": "Embryology, Week 1",
@@ -229,6 +234,7 @@
    "when": "Week 2",
    "title": "Bilaminar disc (two layers)",
    "anim": "",
+   "imgkey": "bilaminar",
    "quote": {
     "quote": "Bilaminar Disc Formation Similar to the outer trophoblast layer, the inner cell mass also differentiates to generate a bilaminar disc composed of the hypoblast and epiblast.",
     "src": "Embryology, Week 2-3",
@@ -241,6 +247,7 @@
    "when": "Week 3",
    "title": "Gastrulation: the primitive streak",
    "anim": "",
+   "imgkey": "gastrulation",
    "quote": {
     "quote": "Gastrulation is a critical process during week 3 of human development.",
     "src": "Embryology, Gastrulation",
@@ -253,6 +260,7 @@
    "when": "Week 3",
    "title": "Three germ layers form",
    "anim": "",
+   "imgkey": "germlayers",
    "quote": {
     "quote": "In triploblastic organisms such as reptiles, birds, and mammals, gastrulation results in a 3-layered organism composed of endoderm, mesoderm, and ectoderm.",
     "src": "Embryology, Gastrulation",
@@ -265,6 +273,7 @@
    "when": "Week 3",
    "title": "Neural plate & neural tube",
    "anim": "",
+   "imgkey": "neural",
    "quote": {
     "quote": "Cells situated ventrally in each somite de-epithelise to form sclerotome, which migrates around the notochord and neural tube to differentiate into the bones of the axial skeleton. Similarly, the myotome also de-epithelializes to form skeletal muscle, with the remaining dermatome forming the dermis of the skin.",
     "src": "Embryology, Week 2-3",
@@ -277,6 +286,7 @@
    "when": "Weeks 4-8",
    "title": "Organogenesis: organs take shape",
    "anim": "",
+   "imgkey": "organogenesis",
    "quote": {
     "quote": "The transformation of a single cell into a complex multicellular organism is an intricate, fascinating process, entailing a series of rapid cell divisions and differentiation.",
     "src": "Embryology, Week 2-3",
@@ -289,6 +299,7 @@
    "when": "Weeks 9-12",
    "title": "Brain expands, body elongates",
    "anim": "",
+   "imgkey": "fetal9",
    "quote": {
     "quote": "Other Organ Systems During weeks 9–12 of fetal development, the brain continues to expand, the body elongates, and ossification continues.",
     "src": "Anatomy and Physiology 2e",
@@ -301,6 +312,7 @@
    "when": "Weeks 13-16",
    "title": "Sensory organs develop",
    "anim": "",
+   "imgkey": "fetal13",
    "quote": {
     "quote": "Weeks 13–16 are marked by sensory organ development.",
     "src": "Anatomy and Physiology 2e",
@@ -313,6 +325,7 @@
    "when": "Weeks 16-20",
    "title": "Quickening: movements felt",
    "anim": "",
+   "imgkey": "fetal16",
    "quote": {
     "quote": "During approximately weeks 16–20, as the fetus grows and limb movements become more powerful, the pregnant person may begin to feel quickening, or fetal movements.",
     "src": "Anatomy and Physiology 2e",
@@ -325,6 +338,7 @@
    "when": "Weeks 17-20",
    "title": "Vernix and lanugo",
    "anim": "",
+   "imgkey": "fetal20",
    "quote": {
     "quote": "A silky hair called lanugo also covers the skin during weeks 17–20, but it is shed as the fetus continues to grow.",
     "src": "Anatomy and Physiology 2e",
@@ -337,6 +351,7 @@
    "when": "Weeks 21-30",
    "title": "Rapid weight gain",
    "anim": "",
+   "imgkey": "fetal24",
    "quote": {
     "quote": "Developmental weeks 21–30 are characterized by rapid weight gain, which is important for maintaining a stable body temperature after birth.",
     "src": "Anatomy and Physiology 2e",
@@ -349,6 +364,7 @@
    "when": "Week 31-birth",
    "title": "Fat fills out, skin matures",
    "anim": "",
+   "imgkey": "fetal31",
    "quote": {
     "quote": "The added fat fills out the hypodermis, and the skin transitions from red and wrinkled to soft and pink.",
     "src": "Anatomy and Physiology 2e",
@@ -492,6 +508,120 @@
     "quote": "Understanding embryonic hematopoiesis provides critical insight into the origins of congenital anemias and hematologic disorders.",
     "src": "Embryology, Hematopoiesis",
     "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  }
+ ],
+ "pathways": [
+  {
+   "name": "Transcription: DNA → mRNA",
+   "icon": "📝",
+   "quote": {
+    "quote": "Both types are synthesized like other body proteins: DNA is transcribed into mRNA, which is translated into an amino acid chain.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 702",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "name": "Translation: mRNA → protein",
+   "icon": "🔤",
+   "quote": {
+    "quote": "Translation is the process of synthesizing a chain of amino acids called a polypeptide.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 125",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "name": "Glucose as fuel",
+   "icon": "🔥",
+   "quote": {
+    "quote": "For example, the compound glucose is an important body fuel.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 59",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  },
+  {
+   "name": "Making glucose (gluconeogenesis)",
+   "icon": "🏭",
+   "quote": {
+    "quote": "Gluconeogenesis is the process that allows the body to form glucose from non-hexose precursors, particularly glycerol, lactate, pyruvate, propionate, and glucogenic amino acids. Gluconeogenesis essentially reverses glycolysis.",
+    "src": "Physiology, Gluconeogenesis",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "name": "Making fat (lipogenesis)",
+   "icon": "🧈",
+   "quote": {
+    "quote": "Lipogenesis When glucose levels are plentiful, the excess acetyl CoA generated by glycolysis can be converted into fatty acids, triglycerides, cholesterol, steroids, and bile salts.",
+    "src": "Anatomy and Physiology 2e",
+    "section": "p. 1124",
+    "licence": "CC BY-NC-SA 4.0"
+   }
+  }
+ ],
+ "heal": [
+  {
+   "stage": "Inflammation: the first response",
+   "icon": "🔴",
+   "quote": {
+    "quote": "Inflammation is an essential aspect of the innate defense mechanism of the body against infectious or noninfectious etiologies.",
+    "src": "Acute Inflammatory Response",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "stage": "Hemostasis: stopping bleeding",
+   "icon": "🩹",
+   "quote": {
+    "quote": "Hemostasis is the mechanism that leads to cessation of bleeding from a blood vessel.",
+    "src": "Physiology, Hemostasis",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "stage": "Clotting cascade",
+   "icon": "🧬",
+   "quote": {
+    "quote": "The coagulation pathway is a cascade of events that leads to hemostasis.",
+    "src": "Physiology, Coagulation Pathways",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "stage": "Wound healing",
+   "icon": "🩹",
+   "quote": {
+    "quote": "Wound healing is a dynamic process involving highly specialized cellular, humoral, and molecular mechanisms. This process consists of 4 overlapping phases—hemostasis, inflammation, proliferation, and remodeling. Any disruption of these processes can cause abnormal wound healing. Wound healing can occur through primary or secondary intention.",
+    "src": "Physiology, Wound Healing",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "stage": "The phases of wound healing",
+   "icon": "📅",
+   "quote": {
+    "quote": "Wound healing is a natural physiological reaction to tissue injury.",
+    "src": "Wound Healing Phases",
+    "section": "Continuing Education Activity",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "stage": "Bone (fracture) healing",
+   "icon": "🦴",
+   "quote": {
+    "quote": "Bone fracture healing is an intricate and dynamic regenerative process that restores damaged bone to its preinjury structure and cellular composition. A fracture is a disruption in the structural continuity of the bone cortex and typically involves varying degrees of injury to the surrounding soft tissues.",
+    "src": "Fracture Healing Overview",
+    "section": "Definition/Introduction",
     "licence": "CC BY-NC-ND 4.0"
    }
   }
@@ -936,6 +1066,58 @@
     "quote": "The lamina propria supports enterocyte functions and facilitates immune surveillance and defense against pathogens.",
     "src": "Anatomy, Abdomen and Pelvis, Small Intestine",
     "section": "Structure and Function",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "goblet",
+   "parent": "endo",
+   "name": "goblet cell",
+   "cl": "CL:0000160",
+   "kind": "cell",
+   "quote": {
+    "quote": "Goblet cells arise from pluripotent stem cells and derive their name from their goblet, cup-like appearance (see Image.",
+    "src": "Histology, Goblet Cells",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "podocyte",
+   "parent": "meso",
+   "name": "podocyte",
+   "cl": "CL:0000653",
+   "kind": "cell",
+   "quote": {
+    "quote": "This unique filtration barrier comprises 3 histological structures: the capillary endothelium of the glomeruli, specialized cells called podocytes, and the fused basement membranes of these cells (Figure 1).",
+    "src": "Histology, Kidney and Glomerulus",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "nk",
+   "parent": "lymphoid",
+   "name": "natural killer cell",
+   "cl": "CL:0000623",
+   "kind": "cell",
+   "quote": {
+    "quote": "Natural killer or NK cells are a subpopulation of large granular lymphocytes that arise from a common NK/T-cell progenitor.",
+    "src": "Histology, Natural Killer Cells",
+    "section": "Introduction",
+    "licence": "CC BY-NC-ND 4.0"
+   }
+  },
+  {
+   "id": "sperm",
+   "parent": "icm",
+   "name": "sperm",
+   "cl": "CL:0000019",
+   "kind": "germ cell",
+   "quote": {
+    "quote": "As mentioned above, spermatogenesis is the process by which sperm cells are produced; germ cells give rise to haploid spermatozoa.",
+    "src": "Histology, Spermatogenesis",
+    "section": "Introduction",
     "licence": "CC BY-NC-ND 4.0"
    }
   }

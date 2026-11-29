@@ -1101,3 +1101,9 @@ blockquote.q footer { font-size: 11px; color: var(--muted); margin-top: 4px; }
 .life-tick { flex: 1; height: 8px; border: 0; border-radius: 3px; background: rgba(255,255,255,.14); cursor: pointer; padding: 0; }
 .life-tick.on { background: #7dcfff; } .life-tick:hover { background: rgba(125,207,255,.6); }
 .life-timeline li[data-stage] { cursor: pointer; } .life-timeline li[data-stage]:hover b { color: #7dcfff; }
+
+/* Life real images + healing */
+.life-imgs { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0; }
+.life-fig { margin: 0; max-width: 260px; }
+.life-fig img { width: 100%; height: auto; border-radius: 8px; border: 1px solid rgba(255,255,255,.14); background: #fff; }
+.life-fig figcaption { font-size: 10px; color: var(--muted); margin-top: 3px; }

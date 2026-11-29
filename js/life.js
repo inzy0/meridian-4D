@@ -72,6 +72,7 @@ function embryo(D) {
   return `<section class="card life-sec" id="life-embryo"><div class="card-h"><h2>🥚 Embryology — 4D development</h2><small>one cell → a baby, across time</small></div>
     <p class="fine">Press play to watch development advance through time (the “4D” axis), or drag the slider. The drawings are schematic; every caption is quoted from a StatPearls Embryology or OpenStax chapter.</p>
     <div class="life-player"><div class="life-stage" id="life-scene">${scene(0)}</div>
+      <div class="life-imgs" id="life-imgs"></div>
       <div class="life-stage-cap" id="life-cap"></div>
       <div class="life-controls"><button class="ghost-btn" id="life-play">▶ Play</button>
         <input type="range" id="life-slider" min="0" max="${D.embryo.length - 1}" value="0" step="1">
@@ -85,7 +86,16 @@ function embryo(D) {
 function dna(D) {
   return `<section class="card life-sec" id="life-dna"><div class="card-h"><h2>🧬 DNA → the molecules of the body</h2><small>one genome, every building block</small></div>
     <p class="fine">The same DNA is read to build proteins, and to run the pathways that make carbohydrates, fats, nucleic acids and blood cells. Each line quoted from its source.</p>
-    <div class="ext-grid">${D.dna.map((x) => `<div class="ext-card"><b>${esc(x.icon)} ${esc(x.class)}</b>${quoteHtml(x.quote)}</div>`).join('')}</div></section>`;
+    <div class="ext-grid">${D.dna.map((x) => `<div class="ext-card"><b>${esc(x.icon)} ${esc(x.class)}</b>${quoteHtml(x.quote)}</div>`).join('')}</div>
+    <h3>How the body builds them (pathways)</h3><p class="fine">Demand-driven: the body reads genes and runs these pathways when it needs the product.</p>
+    <div class="ext-grid">${(D.pathways || []).map((x) => `<div class="ext-card"><b>${esc(x.icon)} ${esc(x.name)}</b>${quoteHtml(x.quote)}</div>`).join('')}</div></section>`;
+}
+
+function heal(D) {
+  if (!D.heal?.length) return '';
+  return `<section class="card life-sec" id="life-heal"><div class="card-h"><h2>🩺 Disease → healing → recovery</h2><small>how the body repairs itself</small></div>
+    <p class="fine">When tissue is injured, the body runs an ordered repair programme — inflammation, clotting, rebuilding, remodelling. Each stage quoted from its source. Education and research only; not treatment advice.</p>
+    <ol class="life-timeline">${D.heal.map((h) => `<li><span class="life-when">${esc(h.icon)}</span><div><b>${esc(h.stage)}</b>${quoteHtml(h.quote)}</div></li>`).join('')}</ol></section>`;
 }
 
 export async function startLife() {
@@ -95,8 +105,10 @@ export async function startLife() {
   host.dataset.ok = '1';
   host.innerHTML = `<div class="life-head"><h1>Life: from a molecule to a human</h1>
     <p class="fine">One connected picture, basic to advanced: the levels a body is built in, the family tree of its cells, how an embryo forms, and how one genome makes every kind of molecule. Sources read ${esc(D.checked)}. Every sentence is quoted — ${esc(D.sources.library)}; cell names ${esc(D.sources.cell_ontology)}. Education and research only, not medical advice.</p>
-    <nav class="life-nav">${[['life-levels', 'Levels'], ['life-tree', 'Cell tree'], ['life-embryo', 'Embryology'], ['life-dna', 'DNA → molecules']].map(([id, n]) => `<a href="#life/${id}">${n}</a>`).join('')}</nav></div>
-    ${levels(D)}${tree(D)}${embryo(D)}${dna(D)}`;
+    <nav class="life-nav">${[['life-levels', 'Levels'], ['life-tree', 'Cell tree'], ['life-embryo', 'Embryology 4D'], ['life-dna', 'DNA → molecules'], ['life-heal', 'Healing']].map(([id, n]) => `<a href="#life/${id}">${n}</a>`).join('')}</nav></div>
+    ${levels(D)}${tree(D)}${embryo(D)}${dna(D)}${heal(D)}`;
+
+  const IMG = await fetch('/meridian-4D/rt/life/img/images.json').then((r) => r.json()).catch(() => ({}));
 
   const ld = host.querySelector('#life-rung-detail');
   host.querySelectorAll('.life-rung').forEach((b) => (b.onclick = () => {
@@ -122,11 +134,16 @@ export async function startLife() {
   const sceneEl = host.querySelector('#life-scene'), cap = host.querySelector('#life-cap');
   const slider = host.querySelector('#life-slider'), whenEl = host.querySelector('#life-when'), playBtn = host.querySelector('#life-play');
   let timer = null;
+  const imgsEl = host.querySelector('#life-imgs');
   const render = (i) => {
     sceneEl.innerHTML = scene(i); sceneEl.firstChild?.classList.add('enter');
     const e = D.embryo[i];
     whenEl.textContent = `${e.when} · ${e.phase}`;
     cap.innerHTML = `<b>${esc(e.title)}</b>${quoteHtml(e.quote)}`;
+    const pics = IMG[e.imgkey] || [];
+    imgsEl.innerHTML = pics.map((m) => `<figure class="life-fig"><img loading="lazy" src="/meridian-4D/rt/life/img/${esc(m.file)}" alt="${esc(m.title)}">
+      <figcaption>${esc(m.title)}${m.author ? ' · ' + esc(m.author) : ''} · <a href="${esc(m.page)}" target="_blank" rel="noopener noreferrer">${esc(m.licence)} ↗</a></figcaption></figure>`).join('')
+      || '<p class="fine muted">Schematic above. (No openly-licensed photo found for this stage.)</p>';
     slider.value = i;
     host.querySelectorAll('.life-tick').forEach((t) => t.classList.toggle('on', +t.dataset.i === i));
   };
