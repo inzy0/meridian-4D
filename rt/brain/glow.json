@@ -309,6 +309,18 @@
      "src": "Neuroanatomy, Cingulate Cortex",
      "section": "Structure and Function",
      "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Motor cortex: primary and non-primary",
+     "show": [
+      "^(left|right) precentral gyrus$",
+      "^(left|right) superior frontal gyrus$"
+     ],
+     "approx": "The premotor cortex and supplementary motor area have no separate meshes; shown with the precentral and superior frontal gyri.",
+     "quote": "Movement control: The frontal lobe contains the motor cortex, which is divided into 2 regions: the primary motor cortex, located posterior to the precentral sulcus, and the nonprimary motor cortices, including the premotor cortex, supplementary motor area, and cingulate motor areas.",
+     "src": "Physiology, Cerebral Cortex Functions",
+     "section": "Function",
+     "licence": "CC BY-NC-ND 4.0"
     }
    ]
   },
@@ -528,6 +540,369 @@
      "quote": "The Broca area is also necessary for language repetition, gesture production, sentence grammar and fluidity, and the interpretation of others' actions.",
      "src": "Neuroanatomy, Broca Area",
      "section": "Structure and Function",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "hunger",
+   "group": "feeling",
+   "label": "Hunger & fullness",
+   "icon": "🍽",
+   "links": [
+    {
+     "area": "Lateral hypothalamus",
+     "show": [
+      "^hypothalamus$",
+      "^(left |right )?hypothalamus$"
+     ],
+     "approx": "The lateral nucleus is part of the hypothalamus; the whole hypothalamus is lit.",
+     "quote": "The lateral hypothalamus perceives hunger and increases eating.",
+     "src": "Neuroanatomy, Hypothalamus",
+     "section": "Structure and Function",
+     "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Ventromedial hypothalamus",
+     "show": [
+      "^hypothalamus$",
+      "^(left |right )?hypothalamus$"
+     ],
+     "approx": "The ventromedial nucleus is part of the hypothalamus; the whole hypothalamus is lit.",
+     "quote": "The ventromedial nucleus regulates feeding behavior.",
+     "src": "Neuroanatomy, Hypothalamus",
+     "section": "Structure and Function",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "temperature",
+   "group": "feeling",
+   "label": "Feeling hot or cold",
+   "icon": "🌡",
+   "links": [
+    {
+     "area": "Hypothalamus (preoptic, anterior, posterior nuclei)",
+     "show": [
+      "^hypothalamus$",
+      "^(left |right )?hypothalamus$"
+     ],
+     "approx": "",
+     "quote": "The preoptic, anterior, and posterior nuclei regulate body temperature by decreasing the sympathetic tone of skeletal muscle, increasing the sympathetic tone of the skin, dilating capillaries, and improving heat exchange with the exterior.",
+     "src": "Neuroanatomy, Hypothalamus",
+     "section": "Structure and Function",
+     "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Primary somatosensory cortex",
+     "show": [
+      "^(left|right) postcentral gyrus$"
+     ],
+     "approx": "",
+     "quote": "The primary somatosensory cortex receives most sensory input from the thalamus and interprets basic somatosensory signals, including touch, position, vibration, pressure, pain, and temperature. The posterior parietal lobe contains 2 regions: the superior parietal lobule and the inferior parietal lobule.",
+     "src": "Physiology, Cerebral Cortex Functions",
+     "section": "Function",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "craving",
+   "group": "feeling",
+   "label": "Craving (the addiction cycle)",
+   "icon": "🔁",
+   "links": [
+    {
+     "area": "Basal ganglia, extended amygdala, prefrontal cortex",
+     "show": [
+      "^(left |right )?caudate nucleus$",
+      "^(left |right )?putamen$",
+      "^(left |right )?globus pallidus",
+      "globus pallidus, (external|internal)",
+      "extended amygdala",
+      "^(left|right) (superior|middle) frontal gyrus$",
+      "^orbital gyrus$"
+     ],
+     "approx": "The model has no separate prefrontal label; shown on the superior and middle frontal gyri and the orbital gyrus.",
+     "quote": "The focal regions of the brain involved with these stages in respective order are the basal ganglia, the extended amygdala, and the prefrontal cortex.",
+     "src": "Neurobiology of Addiction",
+     "section": "Introduction",
+     "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Nucleus accumbens (mesolimbic pathway)",
+     "show": [
+      "nucleus accumbens",
+      "ventral pallidum"
+     ],
+     "approx": "",
+     "quote": "The mesolimbic pathway involves cross-talk between the ventromedial striatum and the nucleus accumbens (NAcc).",
+     "src": "Neurobiology of Addiction",
+     "section": "Key Clinical Considerations",
+     "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Prefrontal cortex: preoccupation and anticipation",
+     "show": [
+      "^(left|right) (superior|middle) frontal gyrus$",
+      "^orbital gyrus$"
+     ],
+     "approx": "The model has no separate prefrontal label; shown on the superior and middle frontal gyri and the orbital gyrus.",
+     "quote": "The signature of this phase is a preoccupation with using the substance, known as \"cravings.\" The prefrontal cortex (PFC) is the brain region primarily involved in the preoccupation/anticipation stage.",
+     "src": "Neurobiology of Addiction",
+     "section": "Key Clinical Considerations",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "alert",
+   "group": "feeling",
+   "label": "Alert & awake",
+   "icon": "⚡",
+   "links": [
+    {
+     "area": "Reticular activating system (brainstem)",
+     "show": [
+      "^segment of (metencephalon|hindbrain)$",
+      "^peduncle of midbrain$"
+     ],
+     "approx": "The reticular activating system is a set of brainstem nuclei with no separate meshes; shown on the brainstem. BodyParts3D stores the pons and medulla as 'segment of metencephalon' and 'segment of hindbrain'; the midbrain is shown by its peduncle.",
+     "quote": "The groupings of neurons that together make up the RAS are ultimately responsible for attention, arousal, modulation of muscle tone, and the ability to focus.",
+     "src": "Neuroanatomy, Reticular Activating System",
+     "section": "Introduction",
+     "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Lateral hypothalamus (orexin)",
+     "show": [
+      "^hypothalamus$",
+      "^(left |right )?hypothalamus$"
+     ],
+     "approx": "The lateral hypothalamus is part of the hypothalamus; the whole hypothalamus is lit.",
+     "quote": "In large part, these centers are activated by the lateral hypothalamus (LH), which releases the neuropeptide orexin in response to the light hitting the eyes, which then stimulates arousal and the transition from sleep to waking. The locus coeruleus is located within the upper dorsolateral pons of the brainstem.",
+     "src": "Neuroanatomy, Reticular Activating System",
+     "section": "Structure and Function",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "group": "feeling",
+   "label": "Sleep & the body clock",
+   "icon": "😴",
+   "links": [
+    {
+     "area": "Suprachiasmatic nucleus (anterior hypothalamus)",
+     "show": [
+      "^hypothalamus$",
+      "^(left |right )?hypothalamus$"
+     ],
+     "approx": "The suprachiasmatic nucleus is part of the hypothalamus; the whole hypothalamus is lit.",
+     "quote": "Sleep forms part of a daily sleep–wake rhythm driven by the SCN in the anterior hypothalamus.",
+     "src": "Physiology of Sleep",
+     "section": "Cellular Level",
+     "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Cortex, hypothalamus, thalamus, brainstem",
+     "show": [
+      "^hypothalamus$",
+      "^(left |right )?hypothalamus$",
+      "^(left |right )?thalamus$",
+      "^segment of (metencephalon|hindbrain)$",
+      "^peduncle of midbrain$"
+     ],
+     "approx": "BodyParts3D stores the pons and medulla as 'segment of metencephalon' and 'segment of hindbrain'; the midbrain is shown by its peduncle.",
+     "quote": "However, contemporary neurophysiologic research has established sleep as a highly dynamic and metabolically active process governed by complex interactions among cortical, hypothalamic, thalamic, and brainstem networks.",
+     "src": "Physiology of Sleep",
+     "section": "Introduction",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "group": "feeling",
+   "label": "Reading faces & social cues",
+   "icon": "🙂",
+   "links": [
+    {
+     "area": "Temporal lobe",
+     "show": [
+      "^(left|right) (middle|inferior) temporal gyrus$",
+      "^(anterior|posterior) part of (left|right) superior temporal gyrus$"
+     ],
+     "approx": "",
+     "quote": "These areas have many important functions such as processing of language, social cues, and emotions, facial recognition (auditory and visual aspects), emotional processing of different stimuli (auditory, olfactory and visual) and theory of mind.",
+     "src": "Neuroanatomy, Temporal Lobe",
+     "section": "Structure and Function",
+     "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Amygdala",
+     "show": [
+      "^(left |right )?amygdala$",
+      "extended amygdala"
+     ],
+     "approx": "",
+     "quote": "The amygdala also functions in regulating anxiety, aggression, fear conditioning, emotional memory, and social cognition. Electrical stimulation of the amygdala evokes fear and anxiety responses in humans while lesions block certain types of unconditioned fear.",
+     "src": "Neuroanatomy, Amygdala",
+     "section": "Structure and Function",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "group": "feeling",
+   "label": "Body signals, taste & risk",
+   "icon": "🫀",
+   "links": [
+    {
+     "area": "Insula",
+     "show": [
+      "^(left|right) insula$"
+     ],
+     "approx": "",
+     "quote": "The insula is important for gustatory and sensorimotor processing, risk-reward behavior, autonomics, pain pathways, and auditory and vestibular functioning.",
+     "src": "Insular Cortex",
+     "section": "Structure and Function",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "touch",
+   "group": "movement",
+   "label": "Sense touch & body position",
+   "icon": "🖐",
+   "links": [
+    {
+     "area": "Postcentral gyrus (primary somatosensory cortex)",
+     "show": [
+      "^(left|right) postcentral gyrus$"
+     ],
+     "approx": "",
+     "quote": "Often referred to as the postcentral gyrus, this area receives sensory input from specific body areas, correlating to specific regions of the contralateral postcentral gyrus.",
+     "src": "Neuroanatomy, Somatosensory Cortex",
+     "section": "Structure and Function",
+     "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Proprioception",
+     "show": [
+      "^(left|right) postcentral gyrus$"
+     ],
+     "approx": "",
+     "quote": "An important example of this would be the sensation of proprioception, which requires the body to maintain information about its current position in space.",
+     "src": "Neuroanatomy, Somatosensory Cortex",
+     "section": "Nerves",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "reach",
+   "group": "movement",
+   "label": "Reach & aim a movement",
+   "icon": "🎯",
+   "links": [
+    {
+     "area": "Superior parietal lobule",
+     "show": [
+      "^(left|right) superior parietal lobule$"
+     ],
+     "approx": "",
+     "quote": "The superior parietal lobule contains the somatosensory association cortex (Brodmann areas 5 and 7), which is involved in higher-order functions such as motor planning.",
+     "src": "Physiology, Cerebral Cortex Functions",
+     "section": "Function",
+     "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Red nucleus (parvocellular part, RNp)",
+     "show": [
+      "red nucleus"
+     ],
+     "approx": "",
+     "quote": "In contrast, the RNp provides an important connection between the motor and premotor cortices as well as the cerebellum and inputs directly into the inferior olivary nucleus. Therefore, this subsection of the RN represents an important link in the motor circuit.",
+     "src": "Neuroanatomy, Red Nucleus",
+     "section": "Structure and Function",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "breathe",
+   "group": "movement",
+   "label": "Breathing rhythm",
+   "icon": "🌬",
+   "links": [
+    {
+     "area": "Brainstem",
+     "show": [
+      "^segment of (metencephalon|hindbrain)$",
+      "^peduncle of midbrain$"
+     ],
+     "approx": "BodyParts3D stores the pons and medulla as 'segment of metencephalon' and 'segment of hindbrain'; the midbrain is shown by its peduncle.",
+     "quote": "It is responsible for many vital functions of life, such as breathing, consciousness, blood pressure, heart rate, and sleep.",
+     "src": "Neuroanatomy, Brainstem",
+     "section": "Introduction",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "swallow",
+   "group": "movement",
+   "label": "Swallowing",
+   "icon": "🥤",
+   "links": [
+    {
+     "area": "Solitary tract nucleus (brainstem)",
+     "show": [
+      "^segment of (metencephalon|hindbrain)$",
+      "^peduncle of midbrain$"
+     ],
+     "approx": "The solitary tract nucleus has no separate mesh; shown on the brainstem. BodyParts3D stores the pons and medulla as 'segment of metencephalon' and 'segment of hindbrain'; the midbrain is shown by its peduncle.",
+     "quote": "Afferent sensory fibers from CN IX, X, and XI in the oropharynx transmit the stimulus to the solitary tract nucleus in the brainstem. Efferent muscle fibers then travel to innervate the muscles of the larynx, pharynx, and esophagus to coordinate a reflex response.",
+     "src": "Physiology, Swallowing",
+     "section": "Mechanism",
+     "licence": "CC BY-NC-ND 4.0"
+    }
+   ]
+  },
+  {
+   "id": "headturn",
+   "group": "movement",
+   "label": "Head turns & steady balance",
+   "icon": "🔄",
+   "links": [
+    {
+     "area": "Central vestibular system",
+     "show": [
+      "^segment of (metencephalon|hindbrain)$",
+      "^peduncle of midbrain$",
+      "^cerebellum$"
+     ],
+     "approx": "The vestibular nuclei have no separate meshes; shown on the brainstem and cerebellum. BodyParts3D stores the pons and medulla as 'segment of metencephalon' and 'segment of hindbrain'; the midbrain is shown by its peduncle.",
+     "quote": "The central vestibular system unites the peripheral signals from both ascending pathways to elicit eye, head, and body motor responses for control of balance and orientation.",
+     "src": "Physiology, Vestibular System",
+     "section": "Cellular Level",
+     "licence": "CC BY-NC-ND 4.0"
+    },
+    {
+     "area": "Vestibulospinal reflex",
+     "show": [
+      "^segment of (metencephalon|hindbrain)$",
+      "^peduncle of midbrain$"
+     ],
+     "approx": "BodyParts3D stores the pons and medulla as 'segment of metencephalon' and 'segment of hindbrain'; the midbrain is shown by its peduncle.",
+     "quote": "The vestibulospinal reflex maintains balance and posture through the coordination of spinal musculature with head movement.",
+     "src": "Physiology, Vestibular System",
+     "section": "Function",
      "licence": "CC BY-NC-ND 4.0"
     }
    ]
