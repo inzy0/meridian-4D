@@ -54,6 +54,7 @@ initMirrorUI();
 import('./site_search.js').then((m) => m.initSearch()).catch((e) => console.error(e));
 import('./mini_player.js').then((m) => m.initPlayer()).catch((e) => console.error(e));
 import('./annotate.js').then((m) => m.initAnnotate()).catch((e) => console.error(e));
+import('./gesture.js').then((m) => m.initGestures()).catch((e) => console.error('gesture', e));
 const MODES = ['mirror', 'lab', 'diag', 'atlas', 'tissue', 'brain', 'molecular', 'clinical', 'tests', 'genome', 'imaging', 'academy', 'train', 'nutrition', 'emergency', 'space', 'life', 'ext', 'about'];
 let saved = 'mirror';
 try { saved = localStorage.getItem('anatomy-lab-mode') || 'mirror'; } catch { /* ignore */ }

@@ -28,7 +28,7 @@ function treeSvg(D) {
   const assignLeaf = (n) => { if (!n.children.length) { n.row = leafY++; } else { n.children.forEach(assignLeaf); n.row = (n.children[0].row + n.children[n.children.length - 1].row) / 2; } };
   roots.forEach((r) => { depth(r); });
   leafY = 0; roots.forEach(assignLeaf);
-  const ROWH = 44, R = 8; const maxD = Math.max(...D.tree.map((n) => n.d || 0));
+  const ROWH = 44, R = 8; const maxD = Math.max(0, ...Object.values(byId).map((n) => n.d || 0)); // depth lives on the byId copies, not D.tree
   const colX = []; let cx = 20; for (let d = 0; d <= maxD; d++) { colX[d] = cx; cx += d < 2 ? 104 : 178; }  // tighten sparse early columns
   const W = cx + 40, H = leafY * ROWH + 30;
   const X = (n) => colX[n.d], Y = (n) => 20 + n.row * ROWH;
