@@ -1613,3 +1613,53 @@ blockquote.q footer { font-size: 11px; color: var(--muted); margin-top: 4px; }
 .ga-rx { font-size: 12px; margin: 4px 0 4px 18px; padding: 0; } .ga-rx li { margin: 3px 0; overflow-wrap: anywhere; }
 .gn-rna { color: #4cc9f0; }
 @media (max-width: 600px) { .ga-row { grid-template-columns: 1fr 70px; } .ga-row .ga-bar { display: none; } .ga-chroms { height: 150px; } .ga-proc, .ga-dev { grid-template-columns: 1fr; } }
+
+/* Extensions: atlases in detail (f9) */
+.at-card { background: rgba(5, 12, 24, .45); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
+.at-card header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
+.at-card h3 { margin: 0; } .at-card h3 a { color: var(--accent); text-decoration: none; }
+.at-nums { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin: 10px 0; }
+.at-nums div { background: rgba(125, 207, 255, .07); border-radius: 10px; padding: 6px 10px; display: flex; flex-direction: column; }
+.at-nums b { font-size: 18px; } .at-nums span { font-size: 11.5px; color: var(--muted); } .at-nums small { font-size: 10px; color: #e0af68; }
+.at-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 16px; }
+.at-grid h4 { margin: 6px 0; color: var(--accent); }
+.at-grid summary { cursor: pointer; font-weight: 600; margin: 4px 0; } .at-grid summary small { color: var(--muted); font-weight: 400; }
+.at-tl { list-style: none; padding: 0; margin: 0; }
+.at-tl li { display: grid; grid-template-columns: 64px 1fr; gap: 8px; border-top: 1px solid var(--line); padding: 6px 0; }
+.at-t { font-variant-numeric: tabular-nums; color: #e0af68; font-size: 12px; }
+.at-os { margin: 0; font-size: 12.5px; color: var(--text); } .at-tl .fine { margin: 2px 0 0; }
+
+/* Brain atlas studio (f9): .bs-* only */
+.br-studio { grid-column: 1 / -1; min-width: 0; }
+.bs-tabs, .bs-stabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 10px; }
+.bs-tabs button, .bs-stabs button { border: 1px solid var(--line); background: rgba(5, 12, 24, .6); color: var(--muted); padding: 6px 13px; border-radius: 999px; font-weight: 600; cursor: pointer; }
+.bs-tabs button.on, .bs-stabs button.on { color: #02101d; background: linear-gradient(135deg, var(--accent), var(--accent2)); border-color: transparent; }
+.bs-grid { display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr) 340px; gap: 12px; align-items: start; }
+.bs-slices { display: grid; gap: 8px; }
+.bs-sl { position: relative; margin: 0; background: #000; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+.bs-sl canvas { width: 100% !important; height: auto !important; max-width: none; display: block; image-rendering: pixelated; cursor: crosshair; }
+.bs-sl figcaption { display: flex; align-items: center; gap: 6px; padding: 4px 6px; font-size: 11px; color: var(--muted); background: rgba(5, 12, 24, .8); }
+.bs-sl figcaption input { flex: 1; accent-color: var(--accent); }
+.bs-tip, .bs-tip3 { position: absolute; pointer-events: none; background: rgba(5, 12, 24, .92); border: 1px solid var(--line); border-radius: 6px; padding: 3px 7px; font-size: 11.5px; z-index: 3; white-space: nowrap; }
+.bs-tip[hidden], .bs-tip3[hidden] { display: none; }
+.bs-3dwrap { position: relative; min-height: 540px; height: 100%; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: radial-gradient(700px 420px at 50% 40%, #12223d 0%, #050a14 70%); }
+.bs-3d, .bs-c3d { width: 100%; height: 100%; min-height: 540px; display: block; outline: none; }
+.bs-keys { position: absolute; left: 8px; bottom: 8px; display: flex; flex-wrap: wrap; gap: 8px; font-size: 11px; color: var(--muted); background: rgba(5, 12, 24, .7); padding: 4px 8px; border-radius: 8px; }
+.bs-keys kbd { display: inline-block; min-width: 16px; text-align: center; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; color: var(--text); background: rgba(255, 255, 255, .06); }
+.bs-scale { position: absolute; left: 8px; bottom: 8px; font-size: 11.5px; background: rgba(5, 12, 24, .7); padding: 3px 8px; border-radius: 6px; }
+.bs-side { background: rgba(5, 12, 24, .45); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; max-height: 760px; overflow: auto; }
+.bs-side h3 { margin: 4px 0; } .bs-side h4 { margin: 10px 0 4px; color: var(--accent); font-size: 13px; }
+.bs-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 8px 0; }
+.bs-facts span { background: rgba(125, 207, 255, .07); border-radius: 8px; padding: 5px 8px; font-size: 11.5px; color: var(--muted); }
+.bs-facts b { display: block; font-size: 14px; color: var(--text); }
+.bs-nb { margin: 4px 0; padding-left: 16px; font-size: 12.5px; } .bs-nb li { margin: 2px 0; } .bs-nb b { display: inline-block; min-width: 70px; color: var(--muted); font-weight: 500; }
+.bs-jb { display: flex; justify-content: space-between; width: 100%; text-align: left; margin: 4px 0; border: 1px solid var(--line); background: rgba(5, 12, 24, .6); color: var(--text); padding: 7px 10px; border-radius: 8px; cursor: pointer; }
+.bs-jb small { color: var(--muted); }
+.bs-opts { display: grid; gap: 6px; margin: 8px 0; } .bs-opts .ok { border-color: #06d6a0; color: #06d6a0; } .bs-opts .bad { border-color: #ff6b81; color: #ff8aa0; }
+.bs-gl { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
+.bs-side label.fine { display: block; margin: 6px 0; }
+.bs-cells { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 12px; align-items: start; }
+.bs-filt { display: grid; gap: 3px; } .bs-filt label { display: flex; align-items: center; gap: 6px; margin: 0; }
+.bs-ccard { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+@media (max-width: 1200px) { .bs-grid { grid-template-columns: minmax(200px, 260px) minmax(0, 1fr); } .bs-grid .bs-side { grid-column: 1 / -1; max-height: none; } }
+@media (max-width: 760px) { .bs-grid, .bs-cells { grid-template-columns: 1fr; } .bs-slices { grid-template-columns: repeat(3, minmax(0, 1fr)); } .bs-3dwrap, .bs-3d, .bs-c3d { min-height: 360px; } }

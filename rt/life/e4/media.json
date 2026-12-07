@@ -497,9 +497,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "figure: timescale of early human development with Carnegie stages",
    "sensitive": false,
-   "bytes": 69069,
+   "bytes": 48434,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "stage",
@@ -512,9 +512,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "histology, human embryos 17-19 days",
    "sensitive": false,
-   "bytes": 62514,
+   "bytes": 42442,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "stage",
@@ -527,9 +527,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "what": "histology section, human embryo",
    "sensitive": false,
-   "bytes": 85119,
+   "bytes": 54015,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "stage",
@@ -542,9 +542,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "figure: human embryonic stages",
    "sensitive": false,
-   "bytes": 111905,
+   "bytes": 72221,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "specimen",
@@ -557,9 +557,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "real specimen (pathology teaching photo)",
    "sensitive": true,
-   "bytes": 40171,
+   "bytes": 26493,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "specimen",
@@ -572,9 +572,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "real specimen (pathology teaching photo)",
    "sensitive": true,
-   "bytes": 46537,
+   "bytes": 31130,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "specimen",
@@ -601,9 +601,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "real specimen (pathology teaching photo)",
    "sensitive": true,
-   "bytes": 43224,
+   "bytes": 27959,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "specimen",
@@ -616,9 +616,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "real specimen (pathology teaching photo)",
    "sensitive": true,
-   "bytes": 110526,
+   "bytes": 75900,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "specimen",
@@ -631,9 +631,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
    "what": "real specimen: gut loops in the umbilical cord (normal at this age)",
    "sensitive": true,
-   "bytes": 47685,
+   "bytes": 34421,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "specimen",
@@ -646,9 +646,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "real specimen (pathology teaching photo)",
    "sensitive": true,
-   "bytes": 38975,
+   "bytes": 25850,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "limb",
@@ -661,9 +661,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "what": "real specimen: foot of a 9-10 week fetus",
    "sensitive": true,
-   "bytes": 20378,
+   "bytes": 19009,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "limb",
@@ -676,9 +676,9 @@
    "licence_url": "",
    "what": "Gray's Anatomy (1918) drawing, public domain",
    "sensitive": false,
-   "bytes": 50694,
+   "bytes": 46116,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -691,9 +691,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 110914,
+   "bytes": 74124,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -706,9 +706,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 86494,
+   "bytes": 59659,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -721,9 +721,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 67281,
+   "bytes": 46016,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -736,9 +736,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 113736,
+   "bytes": 74777,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -751,9 +751,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 92113,
+   "bytes": 63420,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -766,9 +766,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 71820,
+   "bytes": 48934,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -781,9 +781,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 48375,
+   "bytes": 28934,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -796,9 +796,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 35494,
+   "bytes": 23582,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -811,9 +811,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 37643,
+   "bytes": 24352,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -826,9 +826,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 16641,
+   "bytes": 15681,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -841,9 +841,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 50671,
+   "bytes": 31315,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "gut",
@@ -856,9 +856,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 61203,
+   "bytes": 39573,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -871,9 +871,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 45166,
+   "bytes": 29440,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -886,9 +886,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 14133,
+   "bytes": 13344,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -901,9 +901,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 29907,
+   "bytes": 27781,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -916,9 +916,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 17956,
+   "bytes": 16905,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "gut",
@@ -931,9 +931,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 16200,
+   "bytes": 15089,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "gut",
@@ -946,9 +946,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 17307,
+   "bytes": 15981,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "gut",
@@ -961,9 +961,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 46640,
+   "bytes": 32131,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -976,9 +976,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 86429,
+   "bytes": 72741,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -991,9 +991,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 34552,
+   "bytes": 32062,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1006,9 +1006,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 20582,
+   "bytes": 18680,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -1021,9 +1021,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 24119,
+   "bytes": 22077,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1036,9 +1036,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 22729,
+   "bytes": 20811,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1051,9 +1051,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 40343,
+   "bytes": 36722,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1066,9 +1066,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 20790,
+   "bytes": 19249,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1081,9 +1081,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 17835,
+   "bytes": 16467,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1096,9 +1096,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 10119,
+   "bytes": 9213,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1111,9 +1111,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 16733,
+   "bytes": 15233,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "gut",
@@ -1126,9 +1126,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 21139,
+   "bytes": 19129,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -1141,9 +1141,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 21843,
+   "bytes": 19865,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -1156,9 +1156,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 27267,
+   "bytes": 24554,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1171,9 +1171,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 36453,
+   "bytes": 32940,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "heart",
@@ -1186,9 +1186,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 55493,
+   "bytes": 50981,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -1201,9 +1201,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 35915,
+   "bytes": 33352,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1216,9 +1216,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 48718,
+   "bytes": 44561,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -1231,9 +1231,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 26381,
+   "bytes": 23785,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1246,9 +1246,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 21581,
+   "bytes": 19880,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1261,9 +1261,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 27272,
+   "bytes": 25476,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -1276,9 +1276,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 28125,
+   "bytes": 26286,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1291,9 +1291,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 22541,
+   "bytes": 20846,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1306,9 +1306,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 32494,
+   "bytes": 29783,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1321,9 +1321,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 17381,
+   "bytes": 15720,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1336,9 +1336,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 16060,
+   "bytes": 14991,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1351,9 +1351,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 30280,
+   "bytes": 28280,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1366,9 +1366,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 32648,
+   "bytes": 30413,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1381,9 +1381,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 34781,
+   "bytes": 32351,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1396,9 +1396,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 36082,
+   "bytes": 33702,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1411,9 +1411,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 31205,
+   "bytes": 29236,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1426,9 +1426,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 27263,
+   "bytes": 25422,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1441,9 +1441,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 18081,
+   "bytes": 16759,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1456,9 +1456,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 27717,
+   "bytes": 25919,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1471,9 +1471,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 27670,
+   "bytes": 25457,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1486,9 +1486,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 24284,
+   "bytes": 22348,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1501,9 +1501,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 49635,
+   "bytes": 45305,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1516,9 +1516,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 50011,
+   "bytes": 45487,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1531,9 +1531,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 29947,
+   "bytes": 27870,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "heart",
@@ -1546,9 +1546,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 22016,
+   "bytes": 20232,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1561,9 +1561,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 33840,
+   "bytes": 30963,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1576,9 +1576,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 21234,
+   "bytes": 19640,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -1591,9 +1591,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 23002,
+   "bytes": 20671,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "neural",
@@ -1606,9 +1606,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 50502,
+   "bytes": 46806,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "neural",
@@ -1621,9 +1621,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 41508,
+   "bytes": 38869,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -1636,9 +1636,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 17274,
+   "bytes": 15978,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1651,9 +1651,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 26234,
+   "bytes": 23710,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1666,9 +1666,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 14147,
+   "bytes": 13066,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "neural",
@@ -1681,9 +1681,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 83636,
+   "bytes": 65968,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1696,9 +1696,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 29734,
+   "bytes": 26928,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -1711,9 +1711,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 24629,
+   "bytes": 22799,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1726,9 +1726,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 56957,
+   "bytes": 51024,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1741,9 +1741,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 44158,
+   "bytes": 39778,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -1756,9 +1756,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 170333,
+   "bytes": 87045,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1771,9 +1771,9 @@
    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 22932,
+   "bytes": 13997,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -1786,9 +1786,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 177471,
+   "bytes": 111464,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -1801,9 +1801,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 174416,
+   "bytes": 110620,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "gut",
@@ -1816,9 +1816,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 36994,
+   "bytes": 23702,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1831,9 +1831,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 39668,
+   "bytes": 31391,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -1846,9 +1846,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 54029,
+   "bytes": 37679,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "limb",
@@ -1861,9 +1861,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 70232,
+   "bytes": 64875,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1876,9 +1876,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 43154,
+   "bytes": 29563,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1891,9 +1891,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 104233,
+   "bytes": 68702,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1906,9 +1906,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 82293,
+   "bytes": 54561,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -1921,9 +1921,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 102651,
+   "bytes": 69422,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -1936,9 +1936,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 1670,
+   "bytes": 1593,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -1951,9 +1951,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 1690,
+   "bytes": 1578,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -1966,9 +1966,9 @@
    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 32332,
+   "bytes": 21391,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -1995,9 +1995,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 36840,
+   "bytes": 33989,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2010,9 +2010,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 49929,
+   "bytes": 33348,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2025,9 +2025,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 4212,
+   "bytes": 3871,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2040,9 +2040,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 48687,
+   "bytes": 30652,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2055,9 +2055,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 99317,
+   "bytes": 62664,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "gut",
@@ -2070,9 +2070,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 17844,
+   "bytes": 11808,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2085,9 +2085,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 15851,
+   "bytes": 14473,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2100,9 +2100,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 40167,
+   "bytes": 27334,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2115,9 +2115,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 2494,
+   "bytes": 2307,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -2130,9 +2130,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 125141,
+   "bytes": 82736,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2145,9 +2145,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 135830,
+   "bytes": 91602,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -2160,9 +2160,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 53335,
+   "bytes": 37656,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -2175,9 +2175,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 130268,
+   "bytes": 87324,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2190,9 +2190,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 64264,
+   "bytes": 41354,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2205,9 +2205,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 45517,
+   "bytes": 31288,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -2220,9 +2220,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 88342,
+   "bytes": 59031,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2235,9 +2235,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 29051,
+   "bytes": 19526,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2250,9 +2250,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 23304,
+   "bytes": 21137,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "uro",
@@ -2265,9 +2265,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 46216,
+   "bytes": 31515,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2280,9 +2280,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 51594,
+   "bytes": 31708,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "gut",
@@ -2295,9 +2295,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 65986,
+   "bytes": 44759,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2310,9 +2310,9 @@
    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 61425,
+   "bytes": 57498,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2325,9 +2325,9 @@
    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 73710,
+   "bytes": 48051,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2340,9 +2340,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 30090,
+   "bytes": 19150,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2355,9 +2355,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 87914,
+   "bytes": 37079,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -2370,9 +2370,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 39681,
+   "bytes": 26179,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2385,9 +2385,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 30940,
+   "bytes": 21246,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2400,9 +2400,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 2814,
+   "bytes": 2673,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2415,9 +2415,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 120204,
+   "bytes": 82959,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2430,9 +2430,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 35405,
+   "bytes": 23197,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2445,9 +2445,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 40058,
+   "bytes": 26683,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -2460,9 +2460,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 30162,
+   "bytes": 20055,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2475,9 +2475,9 @@
    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 42782,
+   "bytes": 28324,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2490,9 +2490,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 75937,
+   "bytes": 50454,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "neural",
@@ -2505,9 +2505,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 28555,
+   "bytes": 19007,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "neural",
@@ -2520,9 +2520,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 42267,
+   "bytes": 28099,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2535,9 +2535,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 50337,
+   "bytes": 32315,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2550,9 +2550,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 24077,
+   "bytes": 16370,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -2565,9 +2565,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 54934,
+   "bytes": 37163,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -2580,9 +2580,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 40796,
+   "bytes": 26293,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2595,9 +2595,9 @@
    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 8891,
+   "bytes": 8062,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2610,9 +2610,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 9819,
+   "bytes": 9128,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2625,9 +2625,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 56523,
+   "bytes": 36048,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -2640,9 +2640,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 141663,
+   "bytes": 92861,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2655,9 +2655,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 37500,
+   "bytes": 34251,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -2670,9 +2670,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 80350,
+   "bytes": 53340,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2685,9 +2685,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 34459,
+   "bytes": 23858,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -2700,9 +2700,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 90339,
+   "bytes": 62185,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2715,9 +2715,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 184691,
+   "bytes": 112763,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2730,9 +2730,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 37463,
+   "bytes": 24443,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2745,9 +2745,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 132112,
+   "bytes": 82614,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2760,9 +2760,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 115237,
+   "bytes": 73383,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2775,9 +2775,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 111787,
+   "bytes": 71124,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "gut",
@@ -2790,9 +2790,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 79051,
+   "bytes": 51632,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "early",
@@ -2805,9 +2805,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 164186,
+   "bytes": 105899,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -2820,9 +2820,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 43919,
+   "bytes": 29439,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -2835,9 +2835,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 52357,
+   "bytes": 43209,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2850,9 +2850,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 14563,
+   "bytes": 13305,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2865,9 +2865,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 20483,
+   "bytes": 18755,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "face",
@@ -2880,9 +2880,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 23737,
+   "bytes": 21776,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2895,9 +2895,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 19814,
+   "bytes": 18268,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "atlas",
@@ -2910,9 +2910,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 26022,
+   "bytes": 23931,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2925,9 +2925,9 @@
    "licence_url": "",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 18579,
+   "bytes": 16971,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "heart",
@@ -2940,9 +2940,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 13010,
+   "bytes": 11412,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "layers",
@@ -2955,9 +2955,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 49314,
+   "bytes": 31748,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2970,9 +2970,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 117279,
+   "bytes": 66083,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -2985,9 +2985,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 1958,
+   "bytes": 1722,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -3000,9 +3000,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 45140,
+   "bytes": 33197,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "membranes",
@@ -3015,9 +3015,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 44907,
+   "bytes": 33517,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -3030,9 +3030,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 23239,
+   "bytes": 15457,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "fetus",
@@ -3045,9 +3045,9 @@
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "what": "Wikimedia Commons embryology image",
    "sensitive": false,
-   "bytes": 28373,
+   "bytes": 18717,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "neural",
@@ -3060,9 +3060,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 50589,
+   "bytes": 32680,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   },
   {
    "group": "neural",
@@ -3075,9 +3075,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "what": "Wikimedia Commons embryology image (real specimen)",
    "sensitive": true,
-   "bytes": 33992,
+   "bytes": 22579,
    "note": "Resized for the web; picture unchanged.",
-   "slim": 2
+   "slim": 3
   }
  ],
  "skipped": [
