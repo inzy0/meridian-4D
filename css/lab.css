@@ -1663,3 +1663,23 @@ blockquote.q footer { font-size: 11px; color: var(--muted); margin-top: 4px; }
 .bs-ccard { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
 @media (max-width: 1200px) { .bs-grid { grid-template-columns: minmax(200px, 260px) minmax(0, 1fr); } .bs-grid .bs-side { grid-column: 1 / -1; max-height: none; } }
 @media (max-width: 760px) { .bs-grid, .bs-cells { grid-template-columns: 1fr; } .bs-slices { grid-template-columns: repeat(3, minmax(0, 1fr)); } .bs-3dwrap, .bs-3d, .bs-c3d { min-height: 360px; } }
+
+/* Imaging: scan viewer (f9) */
+.sv-card { margin-bottom: 12px; }
+.sv-drop { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px; border: 2px dashed var(--line); border-radius: 12px; margin: 8px 0; }
+.sv-drop.on { border-color: var(--accent); background: rgba(111, 211, 255, .06); }
+.sv-drop label.ghost-btn { cursor: pointer; }
+.sv-status { color: #ffb3c0; }
+.sv-ctl { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 8px 0; }
+.sv-ctl input[type=number] { width: 80px; background: var(--bg2); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; }
+.sv-ctl select, .sv-3dctl select { background: var(--bg2); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; }
+.sv-ctl .on { border-color: #ff6b81; color: #ffb3c0; }
+.sv-read { font-variant-numeric: tabular-nums; }
+.sv-grid { display: grid; grid-template-columns: minmax(220px, 320px) minmax(0, 1fr) 300px; gap: 12px; align-items: start; }
+.sv-planes { display: grid; gap: 8px; }
+.sv-planes canvas { width: 100% !important; height: auto !important; display: block; image-rendering: pixelated; cursor: crosshair; }
+.sv-3d { width: 100%; height: 100%; min-height: 520px; display: block; }
+.sv-3dctl { position: absolute; left: 8px; top: 8px; display: flex; flex-wrap: wrap; gap: 10px; background: rgba(5, 12, 24, .75); padding: 5px 8px; border-radius: 8px; }
+.sv-info th { text-align: left; font-weight: 500; color: var(--muted); } .sv-info td { text-align: left; overflow-wrap: anywhere; }
+@media (max-width: 1100px) { .sv-grid { grid-template-columns: minmax(200px, 280px) minmax(0, 1fr); } .sv-grid .bs-side { grid-column: 1 / -1; } }
+@media (max-width: 700px) { .sv-grid { grid-template-columns: 1fr; } .sv-3d { min-height: 340px; } }
