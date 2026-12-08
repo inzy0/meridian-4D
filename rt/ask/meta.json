@@ -1,5 +1,5 @@
 {
- "N": 131372,
+ "N": 132159,
  "tabs": [
   "academy",
   "atlas",
@@ -17,18 +17,18 @@
   "space",
   "tissue"
  ],
- "avgdl": 78.66,
+ "avgdl": 78.36,
  "k1": 1.2,
  "b": 0.75,
  "nshard": 512,
  "per_u": 1000,
- "n_terms": 60761,
+ "n_terms": 61087,
  "files": {
   "StatPearls chapters (sections)": 92393,
   "clinical/tests.json": 5410,
   "exercises/library.json": 4618,
   "life/lifetree.json": 4076,
-  "performance/performance.json": 2925,
+  "performance/performance.json": 3712,
   "conditions.json": 2661,
   "genome/genes_index.json": 2432,
   "clinical/equipment.json": 1360,
@@ -346,6 +346,6 @@
   "molecular/reactions/R-HSA-5578775.json": 1,
   "molecular/tissue_map.json": 1
  },
- "site_passages": 38979,
+ "site_passages": 39766,
  "note": "Passages quoted unchanged from the site's own sources; StatPearls passages are read from the published chapter files. No generated text."
 }
